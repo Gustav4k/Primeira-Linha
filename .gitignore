@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.voz/
+videos/saida/
+build/icon.png
+# Montados por "npm run motores" a partir dos pacotes do npm
+app/motores/pyodide/
+app/motores/sql/
+app/motores/typescript/
+app/motores/java/
+app/motores/clang/
+app/motores/php/
+app/motores/go/

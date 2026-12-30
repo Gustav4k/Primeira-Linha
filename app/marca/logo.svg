@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Primeira Linha</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path id="linha-fundo" d="M116 0 L396 0 C460.065 0 512 51.935 512 116 L512 396 C512 460.065 460.065 512 396 512 L116 512 C51.935 512 0 460.065 0 396 L0 116 C0 51.935 51.935 0 116 0 Z" fill="#17151f"/>
+    <polygon id="um" points="108,196 218,112 300,112 300,400 208,400 208,224 108,288" fill="#ffffff"/>
+    <path id="cursor" d="M352 92 L386 92 C389.314 92 392 94.686 392 98 L392 414 C392 417.314 389.314 420 386 420 L352 420 C348.686 420 346 417.314 346 414 L346 98 C346 94.686 348.686 92 352 92 Z" fill="#ffc21a"/>
+  </g>
+</svg>

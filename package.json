@@ -1,0 +1,80 @@
+{
+  "name": "primeira-linha",
+  "productName": "Primeira Linha",
+  "version": "1.0.0",
+  "description": "Aprenda a programar do zero, escrevendo. 12 linguagens que rodam no próprio app, aulas, ajudas e vídeos.",
+  "main": "src/main.js",
+  "author": "Gustav4k",
+  "license": "UNLICENSED",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gustav4k/Primeira-Linha.git"
+  },
+  "devDependencies": {
+    "@bjorn3/browser_wasi_shim": "^0.4.2",
+    "@live-codes/java-wasm": "^0.1.0",
+    "@yowasp/clang": "^22.0.0-git20695-13",
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0",
+    "php-wasm": "^0.2.0",
+    "pyodide": "^0.26.4",
+    "sql.js": "^1.17.0",
+    "typescript": "5.9",
+    "yaegi-wasm": "^1.0.2"
+  },
+  "scripts": {
+    "start": "electron .",
+    "motores": "node scripts/motores.mjs",
+    "test": "node testes/aulas.mjs",
+    "uitest": "python testes/testar.py",
+    "dist": "electron-builder --win nsis --x64 --publish never"
+  },
+  "build": {
+    "appId": "io.github.gustav4k.primeiralinha",
+    "productName": "Primeira Linha",
+    "copyright": "© 2026 Gustav4k. Todos os direitos reservados.",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**",
+      "app/**",
+      "build/icon.ico",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "LICENCAS-DE-TERCEIROS.md",
+        "to": "LICENCAS-DE-TERCEIROS.md"
+      },
+      {
+        "from": "build/icon.ico",
+        "to": "icone.ico"
+      }
+    ],
+    "electronLanguages": [
+      "pt-BR"
+    ],
+    "publish": null,
+    "afterPack": "scripts/pristine-exe.js",
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "build/icon.ico",
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Primeira-Linha-Setup-${version}.exe",
+      "shortcutName": "Primeira Linha",
+      "uninstallDisplayName": "Primeira Linha",
+      "include": "build/installer.nsh"
+    }
+  }
+}

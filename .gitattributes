@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.vectorcraft -text
+*.ico binary
+*.woff2 binary
+*.ttf binary
