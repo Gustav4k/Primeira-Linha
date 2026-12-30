@@ -1,1 +1,52 @@
-{ "release": "videos-v1", "videos": {} }
+{
+ "release": "videos-v1",
+ "videos": {
+  "js": {
+   "arquivo": "primeira-linha-js.mp4",
+   "titulo": "JavaScript: a página acorda",
+   "tamanho": 36455646,
+   "sha256": "a6874c6a57fd5168f1838321b85a8cbb1563be007a8aac7105b381aed3a5911a",
+   "duracao": 177.5,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "Abertura"
+    },
+    {
+     "t": 0,
+     "nome": "A página acorda"
+    },
+    {
+     "t": 31.5,
+     "nome": "Dez dias em 1995"
+    },
+    {
+     "t": 66.1,
+     "nome": "Guardar um valor"
+    },
+    {
+     "t": 100.1,
+     "nome": "Decidir"
+    },
+    {
+     "t": 116.5,
+     "nome": "Escutar a pessoa"
+    },
+    {
+     "t": 136.6,
+     "nome": "Onde ele está"
+    },
+    {
+     "t": 146.8,
+     "nome": "O tropeço mais comum"
+    },
+    {
+     "t": 158.9,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "js.vtt",
+   "capa": "js.webp"
+  }
+ }
+}

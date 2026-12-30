@@ -26,8 +26,9 @@
   "scripts": {
     "start": "electron .",
     "motores": "node scripts/motores.mjs",
-    "test": "node testes/aulas.mjs",
-    "uitest": "python testes/testar.py",
+    "test": "python testes/aulas.py",
+    "uitest": "python testes/telas.py",
+    "lancar": "node scripts/lancar.mjs",
     "dist": "electron-builder --win nsis --x64 --publish never"
   },
   "build": {

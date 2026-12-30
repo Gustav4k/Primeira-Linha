@@ -1,0 +1,17 @@
+// Filma os vídeos: electron videos/estudio fotos js 1,5,9 saida.jpg | eventos js | video js
+const { app, BrowserWindow, ipcMain } = require('electron'), path = require('path'), fs = require('fs');
+const V = path.join(__dirname, '..'), [modo, lang, ...resto] = process.argv.slice(process.argv.findIndex(a => ['fotos', 'eventos', 'video'].includes(a)));
+app.setPath('userData', path.join(V, 'saida', '.perfil-' + modo + lang)); app.commandLine.appendSwitch('mute-audio'); app.commandLine.appendSwitch('disable-features', 'CalculateNativeWinOcclusion'); app.commandLine.appendSwitch('allow-file-access-from-files');
+app.whenReady().then(() => {
+  const w = new BrowserWindow({ show: false, x: -6000, y: 0, width: 640, height: 400, skipTaskbar: true, frame: false, webPreferences: { nodeIntegration: true, contextIsolation: false, backgroundThrottling: false } }); w.showInactive();
+  w.webContents.on('console-message', e => console.log(e.message)); ipcMain.on('fim', (_, c) => app.exit(c)); w.loadFile(path.join(V, 'filme.html'));
+  w.webContents.on('did-finish-load', () => w.webContents.executeJavaScript(`(${filmar})(${JSON.stringify({ modo, lang, resto, V })}).catch(e => { console.log('ERRO ' + e.stack); require('electron').ipcRenderer.send('fim', 1); })`));
+});
+async function filmar({ modo, lang, resto, V }) {
+  const fs = require('fs'), { ipcRenderer } = require('electron'), D = V + '/saida/' + lang, tempo = JSON.parse(fs.readFileSync(D + '/tempo.json', 'utf8'));
+  await Promise.all([...document.fonts].map(f => f.load())); const tela = new OffscreenCanvas(1920, 1080), F = montar(lang, tempo, tela), FPS = 60;
+  if (modo === 'eventos') { fs.writeFileSync(D + '/eventos.json', JSON.stringify(F.eventos())); console.log(lang, 'eventos ok'); }
+  if (modo === 'fotos') { const ts = resto[0] === 'cenas' ? F.cenas.flatMap(c => c.q.map((q, i) => c.T0 + Math.min(c.D - .5, (c.q[i + 1] ?? c.D - .4) - .15))) : resto[0].split(',').map(Number), cs = resto[2] ? +resto[2] : 5, w = 480, h = 270, ls = Math.ceil(ts.length / cs), f = new OffscreenCanvas(cs * w, ls * h), y = f.getContext('2d'); ts.forEach((t, i) => { F.quadro(t, true); y.drawImage(tela, i % cs * w, Math.floor(i / cs) * h, w - 4, h - 4); y.fillStyle = '#f0f'; y.font = '16px sans-serif'; y.fillText(t.toFixed(1), i % cs * w + 6, Math.floor(i / cs) * h + 18); }); const b = await (cs === 1 ? tela : f).convertToBlob({ type: 'image/jpeg', quality: .85 }); fs.writeFileSync(resto[1], Buffer.from(await b.arrayBuffer())); }
+  if (modo === 'video') { const n = Math.round(F.dur * FPS), sai = fs.openSync(D + '/imagem.h264', 'w'); let erro = null; const enc = new VideoEncoder({ output: k => { const b = Buffer.alloc(k.byteLength); k.copyTo(b); fs.writeSync(sai, b); }, error: e => erro = e }); enc.configure({ codec: 'avc1.64002a', width: 1920, height: 1080, bitrate: 45e6, framerate: FPS, hardwareAcceleration: 'prefer-hardware', avc: { format: 'annexb' }, latencyMode: 'quality' }); const t0 = performance.now(); for (let i = 0; i < n; i++) { if (erro) throw erro; F.quadro(i / FPS); const f = new VideoFrame(tela, { timestamp: Math.round(i * 1e6 / FPS), duration: Math.round(1e6 / FPS) }); enc.encode(f, { keyFrame: i % 120 === 0 }); f.close(); while (enc.encodeQueueSize > 6) await new Promise(r => setTimeout(r, 1)); if (i % 1800 === 0) console.log(lang, i, '/', n, Math.round(i / (performance.now() - t0) * 1000), 'q/s'); } await enc.flush(); fs.closeSync(sai); console.log(lang, 'filmado', n, 'quadros em', Math.round((performance.now() - t0) / 1000), 's'); }
+  ipcRenderer.send('fim', 0);
+}

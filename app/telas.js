@@ -1,7 +1,7 @@
 // Início, linguagem, vídeos, rascunho, dicionário e ajustes.
 let VIDEOS = {};
 const tempo = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
-const minutos = s => { const m = Math.floor(s / 60), r = Math.round(s % 60); return `${m} min${r ? ' ' + r + ' s' : ''}`; };
+const minutos = s => { const m = Math.floor(s / 60), r = Math.floor(s % 60); return `${m} min${r ? ' ' + r + ' s' : ''}`; };
 
 /* ---------- Início ---------- */
 const OLA = {

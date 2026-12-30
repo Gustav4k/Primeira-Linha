@@ -1,0 +1,148 @@
+WEBVTT
+
+00:00:01.500 --> 00:00:06.006
+Clique em um botão. Uma janela abre, um contador sobe, um personagem pula.
+
+00:00:06.386 --> 00:00:09.490
+Quase sempre, quem fez isso acontecer foi o JavaScript.
+
+00:00:11.170 --> 00:00:14.896
+Imagine uma página da internet sem ele. Ela tem texto, tem imagem
+
+00:00:14.896 --> 00:00:17.033
+e tem um botão bem bonito.
+
+00:00:17.413 --> 00:00:21.418
+Mas você clica, e nada acontece. A página é um cartaz na parede.
+
+00:00:23.098 --> 00:00:24.946
+O JavaScript liga a energia.
+
+00:00:24.946 --> 00:00:27.571
+Agora o botão escuta o clique, muda de cor,
+
+00:00:27.571 --> 00:00:29.243
+conta quantas vezes você apertou
+
+00:00:29.243 --> 00:00:30.544
+e ainda faz festa.
+
+00:00:32.224 --> 00:00:33.704
+Ele nasceu em 1995.
+
+00:00:33.704 --> 00:00:39.257
+A empresa do navegador Netscape queria páginas que respondessem às pessoas.
+
+00:00:39.637 --> 00:00:44.581
+Um programador chamado Brendan Eich escreveu a primeira versão em apenas dez dias.
+
+00:00:44.961 --> 00:00:47.574
+Dois anos depois, ele ganhou regras oficiais,
+
+00:00:47.574 --> 00:00:49.790
+para funcionar igual em todo navegador.
+
+00:00:50.170 --> 00:00:55.542
+E em 2009, com o Node, ele saiu do navegador e foi trabalhar também em servidores.
+
+00:00:57.222 --> 00:00:58.928
+Ah, e uma confusão famosa:
+
+00:00:58.928 --> 00:01:00.386
+JavaScript não é Java.
+
+00:01:00.766 --> 00:01:05.148
+O nome parecido foi só propaganda, porque Java estava na moda naquele ano.
+
+00:01:06.828 --> 00:01:11.074
+Vamos ver como ele pensa. Para guardar um valor, você cria uma variável.
+
+00:01:11.074 --> 00:01:12.528
+É uma caixa com etiqueta.
+
+00:01:12.908 --> 00:01:17.081
+Com a palavra let, você pode trocar o que está dentro quantas vezes quiser.
+
+00:01:17.461 --> 00:01:21.493
+Com const, a caixa fica trancada: o valor entra e não muda mais.
+
+00:01:23.173 --> 00:01:26.474
+No código, fica assim. Os pontos começam em zero.
+
+00:01:26.854 --> 00:01:30.400
+Na linha de baixo, eles recebem o valor antigo, mais dez.
+
+00:01:30.780 --> 00:01:33.384
+E o console.log mostra o resultado na tela.
+
+00:01:33.764 --> 00:01:37.370
+Repare que o texto fica entre aspas, e o nome da variável, não.
+
+00:01:37.750 --> 00:01:39.195
+Rodou! Pontos: dez.
+
+00:01:40.875 --> 00:01:44.074
+Para tomar uma decisão, existe o if, que quer dizer "se".
+
+00:01:44.454 --> 00:01:48.129
+Se os pontos forem maiores ou iguais a dez, passou de fase.
+
+00:01:48.509 --> 00:01:52.660
+Senão, tente de novo. O computador só entra em um dos dois caminhos.
+
+00:01:53.040 --> 00:01:55.547
+Como temos dez pontos, ele entra no primeiro.
+
+00:01:57.227 --> 00:02:01.050
+Agora, a mágica da página. Primeiro, o código encontra o botão.
+
+00:02:01.430 --> 00:02:04.534
+Depois, ele fica de ouvido em pé, esperando um clique.
+
+00:02:04.914 --> 00:02:08.371
+E quando o clique chega, tudo o que está entre as chaves acontece.
+
+00:02:08.751 --> 00:02:10.198
+Isso se chama evento.
+
+00:02:10.578 --> 00:02:14.748
+Soma uma curtida e escreve o número novo no botão. Um milhão de vezes,
+
+00:02:14.748 --> 00:02:15.629
+se for preciso.
+
+00:02:17.309 --> 00:02:19.843
+Hoje ele está em praticamente todo site,
+
+00:02:19.843 --> 00:02:21.207
+em jogos no navegador,
+
+00:02:21.207 --> 00:02:23.935
+em aplicativos de celular, em servidores,
+
+00:02:23.935 --> 00:02:25.836
+e até no aplicativo Primeira Linha.
+
+00:02:27.516 --> 00:02:31.834
+Um aviso de quem já tropeçou. Se você somar o texto cinco com o número um,
+
+00:02:31.834 --> 00:02:33.417
+o resultado é cinquenta e um.
+
+00:02:33.797 --> 00:02:37.965
+Texto gruda. Número soma. Sempre confira o que está guardado na caixa.
+
+00:02:39.645 --> 00:02:41.515
+Então, guarde três ideias.
+
+00:02:41.515 --> 00:02:44.185
+Let e const guardam valores. O if decide.
+
+00:02:44.185 --> 00:02:45.876
+E os eventos escutam a pessoa.
+
+00:02:47.556 --> 00:02:50.246
+Com isso, você já consegue acordar uma página.
+
+00:02:50.246 --> 00:02:52.937
+Agora é a sua vez de escrever a primeira linha.

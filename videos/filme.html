@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>Primeira Linha</title>
+<link rel="stylesheet" href="../app/fontes.css">
+<style>
+@font-face{font-family:Shrikhand;src:url(../app/fontes/shrikhand.woff2)}@font-face{font-family:Unbounded;font-weight:200 900;src:url(../app/fontes/unbounded.woff2)}@font-face{font-family:Grandstander;font-weight:100 900;src:url(../app/fontes/grandstander.woff2)}
+@font-face{font-family:Pixel;src:url(fontes/GeistPixel-Square.ttf)}@font-face{font-family:Fredoka;font-weight:300 700;src:url(../app/fontes/fredoka.woff2)}@font-face{font-family:Boldonse;src:url(fontes/Boldonse-Regular.ttf)}@font-face{font-family:Erica;src:url(fontes/EricaOne-Regular.ttf)}
+@font-face{font-family:Anton;src:url(fontes/anton.woff2)}@font-face{font-family:Caprasimo;src:url(fontes/caprasimo-latin-400-normal.woff2)}@font-face{font-family:Archivo;src:url(fontes/archivo-black.woff2)}@font-face{font-family:Bodoni;src:url(fontes/bodoni.woff2);font-weight:400 900}
+body{margin:0;background:#000}
+</style>
+<script>const ROTEIROS = {};</script>
+<script src="roteiros/js.js"></script><script src="roteiros/python.js"></script><script src="roteiros/html.js"></script><script src="roteiros/css.js"></script><script src="roteiros/ts.js"></script><script src="roteiros/sql.js"></script>
+<script src="roteiros/java.js"></script><script src="roteiros/c.js"></script><script src="roteiros/cpp.js"></script><script src="roteiros/csharp.js"></script><script src="roteiros/php.js"></script><script src="roteiros/go.js"></script>
+<script>
+// As mesmas cores do editor do app, sem o resto do arquivo
+const { REGRAS, NOMES_COR } = (() => { const s = require('fs').readFileSync(decodeURIComponent(new URL('../app/editor.js', location).pathname.slice(1)), 'utf8'); return new Function(s.slice(s.indexOf('const ASPAS'), s.indexOf('function colorir')) + ';return { REGRAS, NOMES_COR }')(); })();
+</script><script src="motor/palco.js"></script><script src="motor/icones.js"></script><script src="motor/cenas.js"></script><script src="motor/unicas.js"></script><script src="motor/aberturas.js"></script><script src="motor/filme.js"></script>
