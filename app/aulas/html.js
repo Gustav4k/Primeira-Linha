@@ -22,7 +22,7 @@ TRILHAS.push({
       testes: [
         ['$$("h1").length === 1 && texto("h1") !== ""', 'Ter um título h1', 'Não encontrei um título `h1` com texto dentro.'],
         ['$$("p").filter(p => p.textContent.trim()).length >= 2', 'Ter dois parágrafos p', 'Preciso ver pelo menos dois parágrafos `p` com texto.'],
-        ['/<\\/h1>/i.test(codigo) && (codigo.match(/<\\/p>/gi) || []).length >= 2', 'Fechar todas as etiquetas', 'Alguma etiqueta não foi fechada. O fechamento tem barra: `</p>`.'],
+        ['/<\\/h1>/i.test(codigo) && (codigo.match(/<\\/p>/gi) || []).length >= 2 && (codigo.match(/<p[\\s>]/gi) || []).length === codigo.match(/<\\/p>/gi).length', 'Fechar todas as etiquetas', 'Alguma etiqueta não foi fechada. O fechamento tem barra: `</p>`.'],
       ],
     },
     {
@@ -41,8 +41,8 @@ TRILHAS.push({
       ],
       dicas: ['Olhe o fim da primeira linha. O que diferencia abrir de fechar?', 'Faltam duas barras: uma no título e uma no primeiro parágrafo.'],
       testes: [
-        ['$$("h1").length === 1', 'Ter só um título', 'Ainda há mais de um `h1`. O segundo deveria ser um fechamento: `</h1>`.'],
-        ['$$("p").length === 2', 'Ter exatamente dois parágrafos', 'Ainda há um parágrafo a mais. Confira o fim da segunda linha.'],
+        ['$$("h1").length === 1 && texto("h1") !== ""', 'Ter só um título', 'Precisa haver um `h1` só, com texto. O segundo deveria ser um fechamento: `</h1>`.'],
+        ['$$("p").length === 2 && $$("p").every(p => p.textContent.trim())', 'Ter exatamente dois parágrafos', 'Precisa haver dois parágrafos com texto, e nenhum vazio. Confira o fim da segunda linha.'],
         ['$("h1") && !$("h1 p")', 'Deixar os parágrafos fora do título', 'Os parágrafos ainda estão dentro do título. Feche o `h1` antes deles.'],
       ],
     },

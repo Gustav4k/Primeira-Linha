@@ -113,7 +113,7 @@ TRILHAS.push({
         '`range(1, 4)` produz os números 1, 2 e 3. Ele **para antes** do segundo número. Parece estranho, mas é sempre assim.',
       ],
       exemplo: { codigo: `for n in range(1, 4):\n    print("Volta", n)\nprint("Fim")`, sai: 'Volta 1\nVolta 2\nVolta 3\nFim' },
-      tarefa: 'Mostre a tabuada do 7, de 1 a 10, uma conta por linha, neste formato: **7 x 1 = 7**.',
+      tarefa: 'Mostre a tabuada do `numero`, de 1 a 10, uma conta por linha, neste formato: **7 x 1 = 7**. Eu vou testar também com outro número.',
       inicio: `numero = 7\n`,
       resposta: `numero = 7\n# range(1, 11) vai de 1 até 10, porque para antes do 11\nfor n in range(1, 11):\n    print(f"{numero} x {n} = {numero * n}")`,
       porque: [

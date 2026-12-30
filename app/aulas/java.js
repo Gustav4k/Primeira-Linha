@@ -55,7 +55,7 @@ TRILHAS.push({
       porque: ['O laço passa por todos, e o `if` funciona como porteiro: só os pares entram.', 'Um `=` guarda, dois `==` comparam. Trocar um pelo outro é o engano mais comum aqui.'],
       dicas: ['Comece com `for (int n = 1; n <= 6; n++) {`.', 'Dentro, pergunte: `if (n % 2 == 0)`.', 'O `println` fica dentro do `if`.'],
       espera: '2\n4\n6',
-      testes: [[R`/for\s*\(|while\s*\(/.test(codigo) && /%/.test(codigo)`, 'Laço com teste de par', 'Use um `for` e, dentro dele, `if (n % 2 == 0)`.']],
+      testes: [[R`/for\s*\(|while\s*\(/.test(codigo) && /%/.test(codigo) && !/print\w*\(\s*"?(2\s*\\n\s*)?4\s*[")\\]/.test(codigo)`, 'Laço com teste de par', 'Use um `for` e, dentro dele, `if (n % 2 == 0)`. Mostre `n`, sem escrever os números.']],
     },
     {
       id: 'java-5', tipo: 'escrever', titulo: 'Métodos: funções com endereço',

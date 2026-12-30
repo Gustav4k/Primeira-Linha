@@ -21,6 +21,9 @@ def aula(g):
     confere(g.evaluate("situacao('php-1')") == 'vi', 'marca como vi a resposta')
     g.click('#recomecar'); g.wait_for_selector('#caixa[open]'); g.click('#caixa .botao'); g.wait_for_timeout(1100)
     confere(g.evaluate("situacao('php-1')") == 'nada', 'recomeçar limpa a marca')
+    # Conta pronta no lugar do laço: o resultado sai certo, mas não vale
+    ir(g, 'js-11'); g.fill('#codigo', 'let duracoes = [4, 3, 5, 3, 6]\nlet total = 4 + 3 + 5 + 3 + 6\nfor (let minutos of duracoes) {\n}\nconsole.log(total)'); g.click('#rodar'); g.wait_for_selector('#veredito.faltou')
+    confere('Troquei' in g.inner_text('#veredito') and g.evaluate("situacao('js-11')") != 'sozinho', 'recusa a conta pronta e explica')
     ir(g, 'cs-6'); g.check('input[value="30"]', force=True); g.click('#palpite .botao'); g.wait_for_selector('#veredito.passou'); confere(True, 'palpite certo')
     ir(g, ''); confere('Continuar' in g.inner_text('.abertura .botao'), 'início oferece continuar')
 

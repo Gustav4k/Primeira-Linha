@@ -21,7 +21,7 @@ TRILHAS.push({
       ],
       dicas: ['Dentro das chaves do `h1`, escreva `color: tomato;`.', 'Crie outra regra embaixo, começando com `p {`.', 'O tamanho da letra é `font-size: 20px;`.'],
       testes: [
-        ['css("h1", "color") === "rgb(255, 99, 71)"', 'Pintar o título de tomato', 'O título ainda não está com a cor `tomato`.'],
+        ['css("h1", "color") === "rgb(255, 99, 71)" && css("p", "color") !== "rgb(255, 99, 71)"', 'Pintar só o título de tomato', 'Só o título deve ficar com a cor `tomato`. Coloque a cor na regra do `h1`.'],
         ['$$("p").every(p => getComputedStyle(p).fontSize === "20px")', 'Deixar os parágrafos com 20px', 'Os parágrafos ainda não estão com `font-size: 20px`.'],
       ],
     },
@@ -87,9 +87,9 @@ TRILHAS.push({
       ],
       dicas: ['São três linhas novas dentro da mesma regra.', 'O espaço de dentro é `padding: 24px;`.', 'A borda é `border: 2px solid purple;` e o canto é `border-radius: 12px;`.'],
       testes: [
-        ['css(".cartao", "paddingTop") === "24px" && css(".cartao", "paddingLeft") === "24px"', 'Dar 24px de espaço por dentro', 'O `padding` precisa ser de `24px` nos quatro lados.'],
-        ['css(".cartao", "borderTopWidth") === "2px" && css(".cartao", "borderTopStyle") === "solid"', 'Ter uma borda contínua de 2px', 'A borda precisa de grossura, tipo e cor: `2px solid` e uma cor.'],
-        ['css(".cartao", "borderTopLeftRadius") === "12px"', 'Arredondar os cantos com 12px', 'Falta `border-radius: 12px`.'],
+        ['css(".cartao", "padding") === "24px"', 'Dar 24px de espaço por dentro', 'O `padding` precisa ser de `24px` nos quatro lados.'],
+        ['css(".cartao", "borderWidth") === "2px" && css(".cartao", "borderStyle") === "solid"', 'Ter uma borda contínua de 2px', 'A borda precisa de grossura, tipo e cor: `2px solid` e uma cor.'],
+        ['css(".cartao", "borderRadius") === "12px"', 'Arredondar os cantos com 12px', 'Falta `border-radius: 12px`.'],
       ],
     },
     {
@@ -111,7 +111,7 @@ TRILHAS.push({
       testes: [
         ['css(".botao", "backgroundColor") === "rgb(65, 105, 225)"', 'Fundo royalblue', 'O fundo ainda não apareceu. Olhe o fim da linha do `background`.'],
         ['css(".botao", "color") === "rgb(255, 255, 255)"', 'Letra branca', 'A letra ainda não está branca. O problema pode estar na linha de cima.'],
-        ['css(".botao", "borderTopLeftRadius") === "8px"', 'Cantos de 8px', 'Os cantos continuam retos. Falta um sinal na linha do `border-radius`.'],
+        ['css(".botao", "borderRadius") === "8px"', 'Cantos de 8px', 'Os cantos continuam retos. Falta um sinal na linha do `border-radius`.'],
         ['css(".botao", "borderTopStyle") === "none"', 'Sem borda', 'A borda padrão continua ali. Confira a escrita de `border`.'],
       ],
     },
@@ -158,7 +158,7 @@ TRILHAS.push({
       dicas: ['Comece pela tela larga: `display: flex`, `gap`, `padding`, `background` e `border-radius`.', 'Depois, embaixo e fora da primeira regra, abra `@media (max-width: 500px) {`.', 'Dentro do `@media`, escreva a regra inteira: `.cartao { flex-direction: column; }`. E feche as duas chaves.'],
       testes: [
         ['css(".cartao", "display") === "flex" && css(".cartao", "columnGap") === "20px" && css(".cartao", "flexDirection") === "row"', 'Capa e texto lado a lado, com 20px entre eles', 'Em tela larga, o `.cartao` precisa de `display: flex` e `gap: 20px`.'],
-        ['css(".cartao", "paddingTop") === "20px" && css(".cartao", "paddingLeft") === "20px"', 'Espaço por dentro de 20px', 'Falta `padding: 20px`.'],
+        ['css(".cartao", "padding") === "20px"', 'Espaço por dentro de 20px', 'Falta `padding: 20px`.'],
         ['(css(".cartao", "backgroundColor") !== "rgba(0, 0, 0, 0)" || css(".cartao", "backgroundImage") !== "none") && parseFloat(css(".cartao", "borderTopLeftRadius")) > 0', 'Fundo colorido e cantos redondos', 'Escolha um `background` e um `border-radius`.'],
         ['[...document.styleSheets].flatMap(f => [...f.cssRules]).some(r => r.media && /max-width:\\s*500px/.test(r.media.mediaText) && [...r.cssRules].some(d => d.selectorText === ".cartao" && d.style.flexDirection === "column"))', 'Virar coluna em telas de até 500px', 'Falta o `@media (max-width: 500px)` com `flex-direction: column` para o `.cartao`.'],
       ],

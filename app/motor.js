@@ -366,7 +366,17 @@ async function rodarPython(aula, codigo, aoImprimir, aoComecar) {
   });
 }
 
-function corrigir(aula, codigo, aoImprimir = () => {}, aoComecar = () => {}) {
+async function corrigir(aula, codigo, aoImprimir, aoComecar) {
+  const r = await rodarAula(aula, codigo, aoImprimir, aoComecar);
+  if (r.erro || !r.testes.every(Boolean)) return r;
+  for (const p of PROVAS[aula.id] || []) {
+    const prova = await segundaProva(aula, codigo, p);
+    if (prova) return { ...r, testes: [...r.testes, false], prova };
+  }
+  return r;
+}
+
+function rodarAula(aula, codigo, aoImprimir = () => {}, aoComecar = () => {}) {
   if (aula.lang === 'python') return rodarPython(aula, codigo, aoImprimir, aoComecar);
   if (MOTORES[aula.lang]) return rodarMotor(aula, codigo, aoImprimir, aoComecar);
   if (aula.lang === 'js' && !aula.html) return rodarJS(aula, codigo, aoImprimir);

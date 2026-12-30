@@ -1,9 +1,12 @@
 # Resolve todas as aulas dentro do app: a resposta precisa passar, o começo precisa falhar, e o exemplo precisa mostrar o que promete.
+# Os códigos de tentativas.js também entram: os errados precisam ser recusados e os outros jeitos certos precisam passar.
 # Uso: python testes/aulas.py [linguagens...]
 import sys
+from pathlib import Path
 from util import abrir
 langs = sys.argv[1:]
 with abrir() as g:
+    g.evaluate('t => { window.TENTATIVAS = (0, eval)(t) }', (Path(__file__).parent / 'tentativas.js').read_text(encoding='utf8'))
     ruins = g.evaluate('''async langs => {
       const ruins = [], norma = t => t.split('\\n').map(l => l.trimEnd()).join('\\n').trim();
       for (const t of TRILHAS) {
@@ -16,11 +19,16 @@ with abrir() as g:
           if (a.tipo !== 'adivinhar') {
             const r = await corrigir(a, a.resposta); if (r.erro || !r.testes.every(Boolean)) diz('resposta', r);
             const c = await corrigir(a, a.inicio); if (!c.erro && c.testes.every(Boolean)) diz('começo já passa', c);
+            const { erradas = [], certas = [] } = TENTATIVAS[a.id] || {};
+            if (PROVAS[a.id] && !erradas.length) ruins.push(a.id + ' tem segunda prova, mas nenhuma tentativa errada');
+            const monta = x => typeof x === 'string' ? x : x.reduce((c, [de, por]) => { if (!c.includes(de)) ruins.push(a.id + ' não achei ' + de); return c.replace(de, () => por); }, a.resposta);
+            for (const x of erradas) { const e = await corrigir(a, monta(x)); if (e.erro) diz('errada nem roda', e); else if (e.testes.every(Boolean)) ruins.push(a.id + ' aceitou errada: ' + monta(x)); }
+            for (const x of certas) { const e = await corrigir(a, monta(x)); if (e.erro || !e.testes.every(Boolean)) { diz('recusou certa', e); ruins.push(JSON.stringify(e.prova || {})); } }
           } else if (!a.html && t.lang !== 'html' && t.lang !== 'css') {
             const r = await corrigir(a, a.codigo); if (r.erro || norma(r.saida.join('\\n')) !== norma(a.resposta)) diz('palpite', r);
             if (a.opcoes && !a.opcoes.includes(a.resposta)) ruins.push(a.id + ' opções');
           }
-          if (a.exemplo.sai && !a.html) { const r = await corrigir({ ...a, testes: [] }, a.exemplo.codigo); if (r.erro || norma(r.saida.join('\\n')) !== norma(a.exemplo.sai)) diz('exemplo', r); }
+          if (a.exemplo.sai && !a.html) { const r = await rodarAula({ ...a, testes: [] }, a.exemplo.codigo); if (r.erro || norma(r.saida.join('\\n')) !== norma(a.exemplo.sai)) diz('exemplo', r); }
         }
       }
       return ruins;

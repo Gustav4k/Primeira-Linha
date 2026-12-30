@@ -2,6 +2,14 @@
 
 O que mudou em cada versão. Os instaladores estão em [Releases](https://github.com/Gustav4k/Primeira-Linha/releases).
 
+## 1.1.1 (2026-12-30)
+
+### Corrigido
+
+- Exercícios que aceitavam a resposta escrita na mão, sem o laço ou a conta que a aula pede. Agora o app troca os valores, roda de novo e vê se o resultado acompanha.
+- Quando a segunda prova falha, o app mostra o que trocou e dá uma dica.
+- Conferência mais exigente em algumas aulas de HTML, CSS, JavaScript, Go e Java.
+
 ## 1.1.0 (2026-12-30)
 
 ### Novo

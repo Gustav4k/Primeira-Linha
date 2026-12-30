@@ -97,7 +97,7 @@ func main() {
       porque: ['Para descer, comece no maior, continue enquanto for pelo menos 1 e use `i--`.', 'O `Já!` fica depois da chave que fecha o laço, então aparece uma vez só.'],
       dicas: ['Comece com `i := 3`.', 'A condição é `i >= 1`, e o passo é `i--`.', 'O último `Println` vai fora do laço.'],
       espera: '3\n2\n1\nJá!',
-      testes: [[R`/for\s/.test(codigo)`, 'Usar for', 'Faça a contagem com um `for`.']],
+      testes: [[R`/for\s/.test(codigo) && !/Print\w*\(\s*"?(3\s*(\\n|,)\s*)?2\s*["),\\]/.test(codigo)`, 'Contar com for', 'Faça a contagem com um `for` e mostre a variável dele, sem escrever os números.']],
     },
     {
       id: 'go-4', tipo: 'escrever', titulo: 'Funções que devolvem',

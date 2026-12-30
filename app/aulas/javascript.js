@@ -238,7 +238,7 @@ TRILHAS.push({
       testes: [
         ['/\\b(for|while|forEach|reduce)\\b/.test(codigo)', 'Usar um laço', 'Não encontrei um laço. Use `for (let minutos of duracoes)`.'],
         ['total === 21', 'Somar tudo em total', 'No fim, `total` deveria valer 21.'],
-        ['saida[saida.length - 1].includes("21")', 'Mostrar o total no fim', 'A última linha deveria mostrar 21.'],
+        ['saida.length === 1 && /\\b21\\b/.test(saida[0])', 'Mostrar o total uma vez só, no fim', 'Deveria aparecer uma linha só, com 21. Coloque o `console.log` depois da chave que fecha o laço.'],
       ],
     },
     {

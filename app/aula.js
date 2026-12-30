@@ -103,8 +103,8 @@ function telaAula(aula) {
   function imprimir(t) { if (viva) { saida.hidden = false; saida.append(t); } }
 
   // Compara linha por linha o que saiu com o que a aula pede.
-  function comparar(saiu) {
-    const quer = aula.espera.split('\n'), veio = saiu.map(l => l.trimEnd()), n = Math.min(12, Math.max(quer.length, veio.length));
+  function comparar(saiu, pedido = aula.espera) {
+    const quer = pedido.split('\n'), veio = saiu.map(l => l.trimEnd()), n = Math.min(12, Math.max(quer.length, veio.length));
     if (!veio.length) return '';
     return `<table class="comparar"><thead><tr><th>Era para sair</th><th>Saiu</th></tr></thead><tbody>${Array.from({ length: n }, (_, i) => `<tr class="${quer[i] === veio[i] ? 'igual' : 'outro'}" style="--i:${i}"><td>${quer[i] === undefined ? '<em>nada</em>' : escapar(quer[i])}</td><td>${veio[i] === undefined ? '<em>nada</em>' : escapar(veio[i]).replace(/^ +/, s => '·'.repeat(s.length))}</td></tr>`).join('')}</tbody></table>`;
   }
@@ -151,8 +151,9 @@ function telaAula(aula) {
       if (!visual && !saida.textContent) saida.innerHTML = `<span class="vazio">Nada apareceu. ${r.erro ? '' : `Use ${COMO_MOSTRA[lang]} para mostrar algo.`}</span>`;
       if (r.erro) return mostrarErro(r.erro, codigo);
       if (r.testes.every(Boolean)) return comemorar();
-      const faltaSaida = aula.espera && !r.testes.at(-1);
-      dizer('faltou', `<h3>${r.testes.some(Boolean) ? 'Quase lá' : 'Ainda não'}</h3><ul class="checagem">${aula.testes.map(([, pedido, falta], i) => `<li class="${r.testes[i] ? 'ok' : 'falta'}" style="--i:${i}"><span class="so-leitor">${r.testes[i] ? 'Feito' : 'Falta'}: </span>${texto(pedido)}${r.testes[i] ? '' : `<p>${texto(falta)}</p>`}</li>`).join('')}</ul>${faltaSaida ? comparar(r.saida) : ''}`);
+      const { prova } = r, itens = prova ? [...aula.testes, [, prova.pedido, prova.falta]] : aula.testes;
+      const tabelaSaida = prova ? (prova.quer ? comparar(prova.saiu, prova.quer) : '') : aula.espera && !r.testes.at(-1) ? comparar(r.saida) : '';
+      dizer('faltou', `<h3>${r.testes.some(Boolean) ? 'Quase lá' : 'Ainda não'}</h3><ul class="checagem">${itens.map(([, pedido, falta], i) => `<li class="${r.testes[i] ? 'ok' : 'falta'}" style="--i:${i}"><span class="so-leitor">${r.testes[i] ? 'Feito' : 'Falta'}: </span>${texto(pedido)}${r.testes[i] ? '' : `<p>${texto(falta)}</p>`}</li>`).join('')}</ul>${tabelaSaida}`);
       som('falta');
     });
     el('recomecar').addEventListener('click', async () => {
