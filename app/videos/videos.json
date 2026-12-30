@@ -4,14 +4,10 @@
   "js": {
    "arquivo": "primeira-linha-js.mp4",
    "titulo": "JavaScript: a página acorda",
-   "tamanho": 36455646,
-   "sha256": "a6874c6a57fd5168f1838321b85a8cbb1563be007a8aac7105b381aed3a5911a",
+   "tamanho": 35896615,
+   "sha256": "cd85ab90cac60fb1507927456582f15caea29c929acf09a17b0ad710779546db",
    "duracao": 177.5,
    "capitulos": [
-    {
-     "t": 0,
-     "nome": "Abertura"
-    },
     {
      "t": 0,
      "nome": "A página acorda"
@@ -47,6 +43,511 @@
    ],
    "legendas": "js.vtt",
    "capa": "js.webp"
+  },
+  "python": {
+   "arquivo": "primeira-linha-python.mp4",
+   "titulo": "Python: quase como falar",
+   "tamanho": 37432249,
+   "sha256": "a049a0dacd6e01936d02169ed56369a6cf822b4b6b974e7709266a0582449dae",
+   "duracao": 190.9,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "Quase como falar"
+    },
+    {
+     "t": 23.8,
+     "nome": "A escada"
+    },
+    {
+     "t": 39.6,
+     "nome": "Um presente de Natal"
+    },
+    {
+     "t": 68.7,
+     "nome": "Primeiro programa"
+    },
+    {
+     "t": 80.4,
+     "nome": "Decidir"
+    },
+    {
+     "t": 103.9,
+     "nome": "Repetir"
+    },
+    {
+     "t": 134.0,
+     "nome": "O canivete"
+    },
+    {
+     "t": 157.0,
+     "nome": "O tropeço mais comum"
+    },
+    {
+     "t": 170.8,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "python.vtt",
+   "capa": "python.webp"
+  },
+  "html": {
+   "arquivo": "primeira-linha-html.mp4",
+   "titulo": "HTML: o esqueleto da internet",
+   "tamanho": 33993846,
+   "sha256": "e803ab0ac4abb0dc50d6380d56ee27e81a6599e7ef01f3ae692f10e48ccfde9e",
+   "duracao": 175.0,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "O esqueleto"
+    },
+    {
+     "t": 20.7,
+     "nome": "As etiquetas"
+    },
+    {
+     "t": 35.1,
+     "nome": "Nascido em um laboratório"
+    },
+    {
+     "t": 61.5,
+     "nome": "Abre e fecha"
+    },
+    {
+     "t": 79.5,
+     "nome": "Marcas com detalhes"
+    },
+    {
+     "t": 97.8,
+     "nome": "Caixas dentro de caixas"
+    },
+    {
+     "t": 130.7,
+     "nome": "O trio"
+    },
+    {
+     "t": 140.7,
+     "nome": "O tropeço mais comum"
+    },
+    {
+     "t": 157.0,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "html.vtt",
+   "capa": "html.webp"
+  },
+  "css": {
+   "arquivo": "primeira-linha-css.mp4",
+   "titulo": "CSS: a roupa da página",
+   "tamanho": 33022218,
+   "sha256": "acb715e7ea24a37f1bbef80a8c84a9cae636d939b0a75d0010e2aba37de2e8c9",
+   "duracao": 185.3,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "A roupa da página"
+    },
+    {
+     "t": 11.8,
+     "nome": "Escolha e descreva"
+    },
+    {
+     "t": 57.0,
+     "nome": "Tudo é uma caixa"
+    },
+    {
+     "t": 80.5,
+     "nome": "Tipo, classe e id"
+    },
+    {
+     "t": 95.2,
+     "nome": "Alinhar sem sofrer"
+    },
+    {
+     "t": 115.5,
+     "nome": "Movimento"
+    },
+    {
+     "t": 130.1,
+     "nome": "Uma página, várias telas"
+    },
+    {
+     "t": 145.6,
+     "nome": "O tropeço mais comum"
+    },
+    {
+     "t": 166.8,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "css.vtt",
+   "capa": "css.webp"
+  },
+  "ts": {
+   "arquivo": "primeira-linha-ts.mp4",
+   "titulo": "TypeScript: o erro que não chega a acontecer",
+   "tamanho": 34515279,
+   "sha256": "81d1176a9e98485f5ce994b8b5d6f406537176fe8bed1bb6ee3f2f163032d51d",
+   "duracao": 163.7,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "O porteiro"
+    },
+    {
+     "t": 11.5,
+     "nome": "O problema"
+    },
+    {
+     "t": 45.9,
+     "nome": "De onde veio"
+    },
+    {
+     "t": 63.8,
+     "nome": "JavaScript por baixo"
+    },
+    {
+     "t": 80.3,
+     "nome": "Funções com contrato"
+    },
+    {
+     "t": 95.0,
+     "nome": "Desenhar um formato"
+    },
+    {
+     "t": 132.7,
+     "nome": "Quando usar"
+    },
+    {
+     "t": 142.3,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "ts.vtt",
+   "capa": "ts.webp"
+  },
+  "sql": {
+   "arquivo": "primeira-linha-sql.mp4",
+   "titulo": "SQL: faça a pergunta certa",
+   "tamanho": 35539446,
+   "sha256": "084add72fa3eb9cb5f19fa32a52c6fb2ff125b46f17317cb5b149b20ff111f70",
+   "duracao": 167.3,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "A pergunta certa"
+    },
+    {
+     "t": 28.3,
+     "nome": "Escolher as colunas"
+    },
+    {
+     "t": 41.1,
+     "nome": "Filtrar"
+    },
+    {
+     "t": 54.0,
+     "nome": "Colocar em ordem"
+    },
+    {
+     "t": 67.6,
+     "nome": "Cinquenta anos"
+    },
+    {
+     "t": 92.0,
+     "nome": "Juntar tabelas"
+    },
+    {
+     "t": 111.5,
+     "nome": "Mudar com cuidado"
+    },
+    {
+     "t": 134.9,
+     "nome": "Onde ele está"
+    },
+    {
+     "t": 148.1,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "sql.vtt",
+   "capa": "sql.webp"
+  },
+  "java": {
+   "arquivo": "primeira-linha-java.mp4",
+   "titulo": "Java: escreva uma vez, rode em todo lugar",
+   "tamanho": 47916434,
+   "sha256": "66920213fae2821fdf69bcab1d00172a5dd5bc2dd6197afa8759997bb37c1b97",
+   "duracao": 195.0,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "Um café quente"
+    },
+    {
+     "t": 40.0,
+     "nome": "O problema das máquinas"
+    },
+    {
+     "t": 51.2,
+     "nome": "A máquina de mentira"
+    },
+    {
+     "t": 67.1,
+     "nome": "A moldura"
+    },
+    {
+     "t": 84.8,
+     "nome": "Tudo com tipo"
+    },
+    {
+     "t": 99.3,
+     "nome": "O molde e o bolo"
+    },
+    {
+     "t": 136.1,
+     "nome": "Muitos ao mesmo tempo"
+    },
+    {
+     "t": 147.0,
+     "nome": "Onde ele está"
+    },
+    {
+     "t": 159.2,
+     "nome": "O tropeço mais comum"
+    },
+    {
+     "t": 174.2,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "java.vtt",
+   "capa": "java.webp"
+  },
+  "c": {
+   "arquivo": "primeira-linha-c.mp4",
+   "titulo": "C: olhando dentro da máquina",
+   "tamanho": 37566692,
+   "sha256": "0665affefe008ed5e2b5d2260a3860ef7fce337b833c3d3e8e0b2b04f91e2a48",
+   "duracao": 184.5,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "Dentro da máquina"
+    },
+    {
+     "t": 33.1,
+     "nome": "Do texto à eletricidade"
+    },
+    {
+     "t": 48.3,
+     "nome": "O primeiro programa"
+    },
+    {
+     "t": 69.4,
+     "nome": "A rua da memória"
+    },
+    {
+     "t": 117.7,
+     "nome": "Sem rede de proteção"
+    },
+    {
+     "t": 129.0,
+     "nome": "A fileira"
+    },
+    {
+     "t": 147.6,
+     "nome": "Onde ele está"
+    },
+    {
+     "t": 160.3,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "c.vtt",
+   "capa": "c.webp"
+  },
+  "cpp": {
+   "arquivo": "primeira-linha-cpp.mp4",
+   "titulo": "C++: força para mundos inteiros",
+   "tamanho": 58263980,
+   "sha256": "47c9037ad3340f343b510d4ff4e1eb209ecdb0a88eb9004e98b2cce701cadfbf",
+   "duracao": 172.0,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "Mundos inteiros"
+    },
+    {
+     "t": 12.1,
+     "nome": "Um a mais"
+    },
+    {
+     "t": 43.3,
+     "nome": "A setinha"
+    },
+    {
+     "t": 61.3,
+     "nome": "A lista que cresce"
+    },
+    {
+     "t": 93.2,
+     "nome": "Força bruta"
+    },
+    {
+     "t": 112.5,
+     "nome": "Cópia ou original"
+    },
+    {
+     "t": 139.8,
+     "nome": "Onde ele está"
+    },
+    {
+     "t": 152.8,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "cpp.vtt",
+   "capa": "cpp.webp"
+  },
+  "csharp": {
+   "arquivo": "primeira-linha-csharp.mp4",
+   "titulo": "C#: do Windows ao seu jogo",
+   "tamanho": 34784184,
+   "sha256": "6f07b20059ef7d3a32d61267866094446b1927da83602c5939c5290899a10857",
+   "duracao": 175.7,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "Uma nota acima"
+    },
+    {
+     "t": 34.2,
+     "nome": "O primeiro programa"
+    },
+    {
+     "t": 50.1,
+     "nome": "O coração de um jogo"
+    },
+    {
+     "t": 66.3,
+     "nome": "Um jogo de verdade"
+    },
+    {
+     "t": 109.1,
+     "nome": "Fichas de personagem"
+    },
+    {
+     "t": 118.4,
+     "nome": "Dois nomes, um monstro"
+    },
+    {
+     "t": 135.9,
+     "nome": "Onde ele está"
+    },
+    {
+     "t": 157.6,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "csharp.vtt",
+   "capa": "csharp.webp"
+  },
+  "php": {
+   "arquivo": "primeira-linha-php.mp4",
+   "titulo": "PHP: o que acontece antes da página",
+   "tamanho": 36481280,
+   "sha256": "24dd49dd7950f0c3bea6ad2ce5ea2a310bb7860dc8753fc30830247ad2f77e54",
+   "duracao": 177.1,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "Antes da página"
+    },
+    {
+     "t": 13.7,
+     "nome": "A viagem"
+    },
+    {
+     "t": 72.7,
+     "nome": "Cifrão e ponto"
+    },
+    {
+     "t": 91.0,
+     "nome": "A fábrica de páginas"
+    },
+    {
+     "t": 108.7,
+     "nome": "Uma página, muitas versões"
+    },
+    {
+     "t": 121.7,
+     "nome": "Nunca confie"
+    },
+    {
+     "t": 135.0,
+     "nome": "O tropeço mais comum"
+    },
+    {
+     "t": 147.7,
+     "nome": "Onde ele está"
+    },
+    {
+     "t": 155.5,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "php.vtt",
+   "capa": "php.webp"
+  },
+  "go": {
+   "arquivo": "primeira-linha-go.mp4",
+   "titulo": "Go: muita coisa ao mesmo tempo",
+   "tamanho": 53282039,
+   "sha256": "1c05eaa1e9476fc743e261dc113928ab28bb6dcb518b0a331d1f3fef37c21ac7",
+   "duracao": 187.4,
+   "capitulos": [
+    {
+     "t": 0,
+     "nome": "Ao mesmo tempo"
+    },
+    {
+     "t": 11.7,
+     "nome": "Cansaço de esperar"
+    },
+    {
+     "t": 40.9,
+     "nome": "Pouca palavra"
+    },
+    {
+     "t": 53.6,
+     "nome": "O primeiro programa"
+    },
+    {
+     "t": 74.8,
+     "nome": "Nada pode sobrar"
+    },
+    {
+     "t": 91.4,
+     "nome": "Um caixa ou vários"
+    },
+    {
+     "t": 109.8,
+     "nome": "O canal"
+    },
+    {
+     "t": 147.2,
+     "nome": "Onde ela está"
+    },
+    {
+     "t": 167.4,
+     "nome": "Para lembrar"
+    }
+   ],
+   "legendas": "go.vtt",
+   "capa": "go.webp"
   }
  }
 }

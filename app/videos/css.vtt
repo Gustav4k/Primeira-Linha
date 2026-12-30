@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00:01.500 --> 00:00:03.973
+A mesma página pode ser um jornal, uma festa
+
+00:00:03.973 --> 00:00:05.437
+ou uma nave espacial.
+
+00:00:05.437 --> 00:00:07.932
+O texto não mudou. Quem mudou foi a roupa.
+
+00:00:08.312 --> 00:00:10.843
+E a roupa da internet se chama CSS.
+
+00:00:12.523 --> 00:00:17.725
+Toda regra de CSS tem duas partes. Primeiro, você escolhe quem vai mudar. Aqui,
+
+00:00:17.725 --> 00:00:19.026
+todos os títulos h1.
+
+00:00:19.406 --> 00:00:22.562
+Depois, entre chaves, você descreve. Cor: tomate.
+
+00:00:22.942 --> 00:00:27.444
+Tamanho da letra: sessenta e quatro pixels. Cada linha tem um nome, dois-pontos,
+
+00:00:27.444 --> 00:00:28.945
+um valor e ponto e vírgula.
+
+00:00:29.325 --> 00:00:30.871
+E o título obedece.
+
+00:00:32.551 --> 00:00:38.179
+No começo da internet, cor e tamanho ficavam misturados com o texto. Em 1994,
+
+00:00:38.179 --> 00:00:42.291
+o norueguês Håkon Wium Lie propôs separar as duas coisas.
+
+00:00:42.671 --> 00:00:45.086
+Dois anos depois, saiu a primeira versão.
+
+00:00:45.466 --> 00:00:50.597
+Por volta de 2012, com os celulares, as páginas aprenderam a mudar de forma.
+
+00:00:50.977 --> 00:00:56.087
+E em 2017, o grid deixou montar páginas como quem arruma uma revista.
+
+00:00:57.767 --> 00:01:01.597
+Aqui está o maior segredo do CSS: tudo na página é uma caixa.
+
+00:01:01.977 --> 00:01:03.676
+No meio, fica o conteúdo.
+
+00:01:04.056 --> 00:01:08.588
+Em volta dele, o padding: um espaço por dentro, como o recheio de um casaco.
+
+00:01:08.968 --> 00:01:10.305
+Depois, a borda.
+
+00:01:10.685 --> 00:01:13.742
+E por fora, a margem, que afasta uma caixa da outra.
+
+00:01:14.122 --> 00:01:16.471
+Quando algo não encaixa na sua página,
+
+00:01:16.471 --> 00:01:19.543
+quase sempre a resposta está em uma dessas camadas.
+
+00:01:21.223 --> 00:01:25.618
+Como escolher quem muda? Pelo nome da marca, você pega todos daquele tipo.
+
+00:01:25.998 --> 00:01:30.378
+Com um ponto, você pega uma classe: só os elementos que têm aquela etiqueta.
+
+00:01:30.758 --> 00:01:34.226
+E com o jogo da velha, um id: um elemento único na página.
+
+00:01:35.906 --> 00:01:39.961
+Durante anos, centralizar uma caixa foi piada entre programadores.
+
+00:01:39.961 --> 00:01:41.241
+Hoje existe o flex.
+
+00:01:41.621 --> 00:01:43.447
+Você diz: display flex.
+
+00:01:43.447 --> 00:01:45.201
+E os itens ficam lado a lado.
+
+00:01:45.581 --> 00:01:47.355
+Quer espaço entre eles? Gap.
+
+00:01:47.735 --> 00:01:50.190
+Quer no centro? Justify content, center.
+
+00:01:50.570 --> 00:01:54.524
+Quer em coluna? Muda a direção. O navegador faz a conta para você.
+
+00:01:56.204 --> 00:01:59.492
+O CSS também se mexe. Este botão é dourado.
+
+00:01:59.872 --> 00:02:04.297
+E quando o mouse passa por cima, ele fica cor de tomate e cresce um pouco.
+
+00:02:04.677 --> 00:02:09.162
+A linha do transition é que faz a mudança ser suave. Sem ela, seria um susto.
+
+00:02:10.842 --> 00:02:14.455
+Sua página vai aparecer em um monitor enorme, em um tablet
+
+00:02:14.455 --> 00:02:15.829
+e em um celular pequeno.
+
+00:02:16.209 --> 00:02:18.082
+Com a regra media, você diz:
+
+00:02:18.082 --> 00:02:21.193
+se a tela for estreita, coloque tudo em uma coluna só.
+
+00:02:21.573 --> 00:02:24.652
+É a mesma página, com a roupa certa para cada lugar.
+
+00:02:26.332 --> 00:02:29.308
+Se uma regra não funcionou, procure o ponto e vírgula.
+
+00:02:29.688 --> 00:02:33.790
+Quando ele falta, o navegador junta as duas linhas, não entende nada
+
+00:02:33.790 --> 00:02:35.223
+e ignora tudo em silêncio.
+
+00:02:35.603 --> 00:02:38.179
+Um símbolo de nada, e pronto: tudo volta.
+
+00:02:39.859 --> 00:02:43.607
+E olha: ninguém sabe todas as propriedades. Não precisa decorar.
+
+00:02:43.607 --> 00:02:45.863
+Troque um valor, olhe, e troque de novo.
+
+00:02:47.543 --> 00:02:49.842
+Então: escolha quem muda e descreva como.
+
+00:02:50.222 --> 00:02:52.063
+Lembre que tudo é uma caixa.
+
+00:02:52.443 --> 00:02:54.631
+E deixe o flex alinhar por você.
+
+00:02:56.311 --> 00:03:00.703
+Pegue uma página sem graça e dê uma roupa nova para ela. Agora é a sua vez.

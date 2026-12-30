@@ -1,0 +1,154 @@
+WEBVTT
+
+00:00:01.500 --> 00:00:03.754
+Este símbolo não é um jogo da velha.
+
+00:00:03.754 --> 00:00:06.368
+Em uma partitura, ele se chama sustenido,
+
+00:00:06.368 --> 00:00:08.391
+e deixa a nota um pouquinho mais alta.
+
+00:00:08.771 --> 00:00:11.043
+O C, uma nota acima. Lê-se cê sharp.
+
+00:00:12.723 --> 00:00:15.485
+A Microsoft apresentou a linguagem em 2000.
+
+00:00:15.485 --> 00:00:18.059
+O time era liderado por Anders Hejlsberg.
+
+00:00:18.439 --> 00:00:22.534
+Em 2002, ela saiu de vez, para fazer programas de Windows.
+
+00:00:22.914 --> 00:00:27.660
+Em 2005, chegou a Unity, um motor para criar jogos, que adotou o C#.
+
+00:00:28.040 --> 00:00:33.239
+E em 2014, ele abriu o código, e passou a rodar também em Mac e Linux.
+
+00:00:34.919 --> 00:00:37.672
+Using System pega as ferramentas básicas.
+
+00:00:38.052 --> 00:00:41.932
+A classe é a casa do código, e o Main, com M maiúsculo, é a porta.
+
+00:00:42.312 --> 00:00:44.718
+Guardamos o nome da heroína em um texto.
+
+00:00:45.098 --> 00:00:47.474
+E Console.WriteLine escreve na tela.
+
+00:00:47.854 --> 00:00:49.165
+Bem-vinda, Iara.
+
+00:00:50.845 --> 00:00:53.164
+Todo jogo tem um coração batendo.
+
+00:00:53.164 --> 00:00:54.926
+Ele se chama laço principal.
+
+00:00:55.306 --> 00:00:58.977
+A cada volta, o jogo lê os botões, move tudo e desenha a tela.
+
+00:00:59.357 --> 00:01:03.847
+Isso acontece sessenta vezes por segundo, ou mais. Se uma volta demorar,
+
+00:01:03.847 --> 00:01:05.385
+você sente o jogo travar.
+
+00:01:07.065 --> 00:01:10.636
+Vamos montar um. Aqui está a heroína: um quadrado, por enquanto.
+
+00:01:11.016 --> 00:01:14.471
+Ela anda porque, a cada volta, somamos um pouco à posição.
+
+00:01:14.851 --> 00:01:18.014
+Ela pula porque trocamos a velocidade para cima,
+
+00:01:18.014 --> 00:01:19.770
+e a gravidade puxa de volta.
+
+00:01:20.150 --> 00:01:23.038
+Moedas: se a distância for pequena, some um ponto.
+
+00:01:23.418 --> 00:01:26.146
+E um inimigo: se encostar, perde vida. Pule!
+
+00:01:26.526 --> 00:01:29.683
+Pronto. Isso é um jogo de plataforma. O resto é capricho.
+
+00:01:31.363 --> 00:01:34.419
+Na Unity, o método Update é chamado a cada quadro.
+
+00:01:34.799 --> 00:01:37.618
+Aqui, a posição anda conforme a velocidade.
+
+00:01:37.998 --> 00:01:40.530
+E se a tecla de espaço foi apertada, pula.
+
+00:01:40.910 --> 00:01:44.344
+O delta time é o tempo que passou desde o quadro anterior.
+
+00:01:44.344 --> 00:01:48.127
+Ele faz o jogo andar igual em um computador rápido e em um lento.
+
+00:01:49.807 --> 00:01:53.859
+Cada personagem é um objeto, com a sua ficha. Vida, que é um número.
+
+00:01:54.239 --> 00:01:55.555
+Nome, que é um texto.
+
+00:01:55.935 --> 00:01:57.430
+E "voa", que é sim ou não.
+
+00:01:59.110 --> 00:02:02.239
+Agora, uma pegadinha. Criamos um monstro, chamado A.
+
+00:02:02.619 --> 00:02:04.674
+E dizemos que B é igual a A.
+
+00:02:05.054 --> 00:02:07.309
+Ferimos o B. Quanto de vida tem o A?
+
+00:02:07.689 --> 00:02:08.846
+Trinta também!
+
+00:02:09.226 --> 00:02:13.872
+Só existe um new, então só existe um monstro, com dois nomes. Para ter dois,
+
+00:02:13.872 --> 00:02:15.018
+use new duas vezes.
+
+00:02:16.698 --> 00:02:19.611
+Ele está em milhares de jogos feitos na Unity,
+
+00:02:19.991 --> 00:02:21.697
+em programas do Windows,
+
+00:02:22.077 --> 00:02:24.015
+em aplicativos de celular
+
+00:02:24.395 --> 00:02:26.341
+e em servidores de empresas.
+
+00:02:28.021 --> 00:02:30.407
+E um conselho para quem sonha em fazer jogos:
+
+00:02:30.407 --> 00:02:33.764
+não comece pelo jogo dos seus sonhos. Comece por um quadrado
+
+00:02:33.764 --> 00:02:36.645
+que pula. Termine esse. Depois, faça o próximo.
+
+00:02:38.325 --> 00:02:39.967
+Lembre: o Main é a porta.
+
+00:02:40.347 --> 00:02:42.270
+O laço é o coração do jogo.
+
+00:02:42.650 --> 00:02:44.772
+E cada new cria um objeto novo.
+
+00:02:46.452 --> 00:02:51.100
+O compilador já está no seu Windows. Só falta a sua ideia. Agora é a sua vez.

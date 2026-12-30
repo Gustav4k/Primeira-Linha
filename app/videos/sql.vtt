@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:01.500 --> 00:00:03.325
+Quando você procura uma música,
+
+00:00:03.325 --> 00:00:04.840
+abre uma conversa antiga
+
+00:00:04.840 --> 00:00:06.959
+ou olha o seu histórico de compras,
+
+00:00:06.959 --> 00:00:09.110
+alguém fez uma pergunta a uma tabela.
+
+00:00:09.490 --> 00:00:12.008
+A língua dessa pergunta se chama SQL.
+
+00:00:13.688 --> 00:00:16.915
+Os dados moram em tabelas, parecidas com planilhas.
+
+00:00:17.295 --> 00:00:21.018
+Cada coluna guarda um tipo de informação: aqui, os artistas.
+
+00:00:21.398 --> 00:00:24.485
+E cada linha é uma coisa: aqui, uma música inteira.
+
+00:00:24.485 --> 00:00:27.394
+Um aplicativo grande tem milhões de linhas assim.
+
+00:00:29.074 --> 00:00:33.835
+A pergunta mais simples é esta: selecione título e ano, da tabela músicas.
+
+00:00:34.215 --> 00:00:39.193
+E as outras colunas saem de cena. Repare: você diz o que quer, e não como procurar.
+
+00:00:39.193 --> 00:00:40.141
+O banco se vira.
+
+00:00:41.821 --> 00:00:46.220
+Quer só as antigas? Acrescente o where, que quer dizer "onde".
+
+00:00:46.220 --> 00:00:48.315
+Onde o ano for menor que 1980.
+
+00:00:48.695 --> 00:00:53.067
+É uma peneira. O banco olha linha por linha, e só passa quem cumpre a condição.
+
+00:00:54.747 --> 00:00:57.403
+E as mais tocadas? Order by coloca em ordem,
+
+00:00:57.403 --> 00:01:00.001
+e o desc quer dizer "do maior para o menor".
+
+00:01:00.381 --> 00:01:02.160
+Olha elas trocando de lugar.
+
+00:01:02.540 --> 00:01:06.688
+Com limit três, ficam só as três primeiras. Acabou de nascer um ranking.
+
+00:01:08.368 --> 00:01:14.722
+A ideia é antiga. Em 1970, o matemático Edgar Codd propôs guardar tudo em tabelas.
+
+00:01:15.102 --> 00:01:21.318
+Em 1974, Donald Chamberlin e Raymond Boyce criaram a linguagem, dentro da IBM.
+
+00:01:21.698 --> 00:01:24.803
+Em 1986, ela virou padrão.
+
+00:01:25.183 --> 00:01:26.979
+E em 2000 nasceu o SQLite,
+
+00:01:26.979 --> 00:01:31.103
+um banco pequenino que hoje mora em praticamente todo celular.
+
+00:01:32.783 --> 00:01:35.943
+Agora, o superpoder. Uma tabela guarda os artistas.
+
+00:01:35.943 --> 00:01:37.430
+Outra guarda as músicas.
+
+00:01:37.810 --> 00:01:41.878
+A música não repete o nome do artista: ela guarda só o número dele.
+
+00:01:42.258 --> 00:01:45.109
+Com join, as duas se encontram por esse número,
+
+00:01:45.109 --> 00:01:46.678
+e a resposta vem completa.
+
+00:01:47.058 --> 00:01:50.618
+Se o artista mudar de nome, você corrige em um lugar só.
+
+00:01:52.298 --> 00:01:56.680
+SQL também muda dados. Update, na tabela músicas, coloque zero.
+
+00:01:57.060 --> 00:01:58.964
+Onde o título for Aquarela.
+
+00:01:59.344 --> 00:02:02.229
+Essa última linha salva empregos. Sem o where,
+
+00:02:02.229 --> 00:02:05.299
+a mudança vale para todas as músicas. Para sempre.
+
+00:02:06.979 --> 00:02:09.902
+Um hábito de quem é cuidadoso: antes de mudar,
+
+00:02:09.902 --> 00:02:13.968
+faça um select com o mesmo filtro, olhe o que apareceu, e só então mude.
+
+00:02:15.648 --> 00:02:17.094
+Ele está nas lojas,
+
+00:02:17.474 --> 00:02:19.345
+nos aplicativos do celular,
+
+00:02:19.725 --> 00:02:21.417
+nos placares de jogos
+
+00:02:21.797 --> 00:02:23.674
+e nos relatórios das empresas.
+
+00:02:23.674 --> 00:02:27.125
+Saber fazer uma boa pergunta serve em qualquer profissão.
+
+00:02:28.805 --> 00:02:30.982
+Leve estas quatro: select escolhe,
+
+00:02:31.362 --> 00:02:32.363
+where filtra,
+
+00:02:32.743 --> 00:02:34.210
+order by organiza,
+
+00:02:34.590 --> 00:02:35.778
+e join junta.
+
+00:02:37.458 --> 00:02:41.646
+As tabelas estão esperando no aplicativo. O que você vai perguntar?
+
+00:02:41.646 --> 00:02:42.755
+Agora é a sua vez.

@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:01.500 --> 00:00:04.270
+Imagine um porteiro na entrada do seu programa.
+
+00:00:04.270 --> 00:00:06.121
+Texto só entra onde cabe texto.
+
+00:00:06.121 --> 00:00:08.119
+Número só entra onde cabe número.
+
+00:00:08.499 --> 00:00:10.615
+Esse porteiro se chama TypeScript.
+
+00:00:12.295 --> 00:00:16.561
+Para entender por que ele existe, veja este JavaScript. O preço é trinta.
+
+00:00:16.941 --> 00:00:18.883
+O total é o preço, mais cinco.
+
+00:00:19.263 --> 00:00:20.664
+E mostramos na tela.
+
+00:00:21.044 --> 00:00:23.467
+Trezentos e cinco! Ninguém avisou nada.
+
+00:00:23.847 --> 00:00:27.399
+O trinta estava entre aspas. Era um texto, e texto gruda.
+
+00:00:27.399 --> 00:00:29.603
+Imagine isso em uma loja de verdade.
+
+00:00:31.283 --> 00:00:36.211
+Agora, com TypeScript. Dois-pontos, number. Você colou uma etiqueta na caixa: aqui,
+
+00:00:36.211 --> 00:00:36.798
+só número.
+
+00:00:37.178 --> 00:00:41.030
+E antes de o programa rodar, ele avisa: isso é um texto, e não cabe.
+
+00:00:41.410 --> 00:00:44.942
+Você conserta em dois segundos, e o cliente nunca vê o erro.
+
+00:00:46.622 --> 00:00:51.783
+Ele foi publicado em 2012, pela Microsoft. No comando estava Anders Hejlsberg,
+
+00:00:51.783 --> 00:00:53.220
+que também criou o C#.
+
+00:00:53.600 --> 00:00:55.926
+Em 2014, veio a versão um.
+
+00:00:56.306 --> 00:00:59.162
+Dois anos depois, projetos enormes já usavam.
+
+00:00:59.542 --> 00:01:02.861
+E hoje ele está entre as linguagens mais usadas do mundo.
+
+00:01:04.541 --> 00:01:07.933
+E aqui vem o truque: o navegador nem conhece TypeScript.
+
+00:01:08.313 --> 00:01:10.710
+Seu código passa por uma conferência.
+
+00:01:11.090 --> 00:01:14.403
+As etiquetas são retiradas, e sobra JavaScript puro.
+
+00:01:14.783 --> 00:01:19.414
+É esse JavaScript que roda. Então tudo o que você já sabe continua valendo.
+
+00:01:21.094 --> 00:01:23.719
+Uma função com etiquetas vira um contrato.
+
+00:01:24.100 --> 00:01:26.888
+Entram dois números, e a promessa é: sai um número.
+
+00:01:27.268 --> 00:01:28.526
+Dentro, a conta.
+
+00:01:28.906 --> 00:01:32.522
+Quem chama já sabe o que mandar. Noventa reais, três pessoas.
+
+00:01:32.902 --> 00:01:34.115
+Trinta para cada.
+
+00:01:35.795 --> 00:01:40.166
+Dá até para desenhar o formato de uma coisa inteira. Um filme tem um título,
+
+00:01:40.166 --> 00:01:40.848
+que é texto,
+
+00:01:41.228 --> 00:01:42.949
+tem uma duração, que é número,
+
+00:01:43.329 --> 00:01:45.863
+e tem um "já vi", que é verdadeiro ou falso.
+
+00:01:47.543 --> 00:01:50.668
+No código, a palavra type dá um nome a esse desenho.
+
+00:01:51.048 --> 00:01:54.073
+Agora, tente criar um filme e esquecer uma parte.
+
+00:01:54.453 --> 00:01:56.591
+Ele percebe na hora: faltou o "visto".
+
+00:01:56.591 --> 00:01:59.608
+É como um formulário que não deixa você pular um campo.
+
+00:02:01.288 --> 00:02:06.179
+Sem tipos, você descobre o erro quando o programa roda. Às vezes, tarde demais.
+
+00:02:06.559 --> 00:02:09.096
+Com tipos, você descobre enquanto escreve.
+
+00:02:09.096 --> 00:02:11.750
+E o editor ainda completa os nomes para você.
+
+00:02:13.430 --> 00:02:14.916
+Então, quando usar?
+
+00:02:14.916 --> 00:02:17.274
+Para um teste rápido, JavaScript resolve.
+
+00:02:17.274 --> 00:02:18.587
+Para um projeto que cresce,
+
+00:02:18.587 --> 00:02:21.369
+com muita gente mexendo, as etiquetas valem ouro.
+
+00:02:23.049 --> 00:02:26.552
+Para lembrar: a etiqueta vem depois do nome, com dois-pontos.
+
+00:02:26.932 --> 00:02:28.827
+O erro aparece antes de rodar.
+
+00:02:29.207 --> 00:02:31.314
+E, no fim, tudo vira JavaScript.
+
+00:02:32.994 --> 00:02:38.011
+Se você já escreveu JavaScript, já sabe quase tudo. Falta só colar as etiquetas.
+
+00:02:38.011 --> 00:02:39.126
+Agora é a sua vez.
