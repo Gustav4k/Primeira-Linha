@@ -1,0 +1,15 @@
+{
+  "versao": "1.0.0",
+  "data": "2026-12-30",
+  "tamanho": 159208977,
+  "sha256": "10417b51cae9f8a142e70db06a2cc787a7ddb5ba3cfc32e941dbdff7d9ed6f0c",
+  "novidades": [
+    "Primeira versão para Windows: 95 aulas em 12 linguagens, rodando no próprio computador.",
+    "12 vídeos narrados, um por linguagem, com legendas e capítulos.",
+    "Ajudas em cada exercício: dicas uma por vez, explicação do código, erros em português e resposta comentada.",
+    "Rascunho livre e dicionário de palavras nas 12 linguagens.",
+    "Ajustes para mudar cores, letras, cantos, animações, sons e editor.",
+    "Aviso de atualização com o que há de novo, e um botão para procurar na hora."
+  ],
+  "correcoes": []
+}
