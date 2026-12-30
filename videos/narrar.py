@@ -34,19 +34,22 @@ def roteiros():
 LEG = {'H ref': 'href', 'H um': 'h1', 'C sharp': 'C#', 'cê sharp': 'cê sharp', 'C mais mais': 'C++', 'cê aut': 'cout', 'por cento D': '%d', 'barra N': '\\n', 'E comercial': '&', 'Console Write Line': 'Console.WriteLine', 'console log': 'console.log', 'System out print line': 'System.out.println', 'print line': 'Println', 'Print line': 'Println', 'HTML cinco': 'HTML5', 'PHP oito': 'PHP 8', 'Python três': 'Python 3'}
 def main(quais):
     import onnxruntime as ort; from kokoro_onnx import Kokoro
-    o = ort.SessionOptions(); o.intra_op_num_threads = 5; k = Kokoro.from_session(ort.InferenceSession(str(VOZ / 'kokoro-v1.0.onnx'), o, providers=['CPUExecutionProvider']), str(VOZ / 'voices-v1.0.bin'))
+    o = ort.SessionOptions(); o.intra_op_num_threads = 5; k = None if all((VOZ / 'longas' / l).exists() for l in quais or roteiros()) else Kokoro.from_session(ort.InferenceSession(str(VOZ / 'kokoro-v1.0.onnx'), o, providers=['CPUExecutionProvider']), str(VOZ / 'voices-v1.0.bin'))
     guarda = VOZ / 'falas'; guarda.mkdir(exist_ok=True); RT = roteiros()
     for l in quais or RT:
-        r = RT[l]; t = 0; pedacos = []; cenas = []; legs = []
+        r = RT[l]; t = 0; pedacos = []; cenas = []; legs = []; longa = VOZ / 'longas' / l; pronta = json.loads((longa / 'deixas.json').read_text()) if longa.exists() else None; nf = 0   # voz de fora, já separada por encaixar.py
         for n, c in enumerate(r['cenas']):
             c0 = t; t += 1.5 if n == 0 else .75; falas = []
             for f in c['falas']:
-                partes = [p.strip() for p in f.split('|')]; fs = [fonemas(k, p) for p in partes]; ph = ' '.join(fs); h = guarda / (hashlib.sha1((r['voz'] + ph).encode()).hexdigest()[:16] + '.wav')
-                if not h.exists(): a, _ = k.create(ph, voice=r['voz'], speed=.97, lang='pt-br', is_phonemes=True); sf.write(h, a, R)
-                a, _ = sf.read(h); e = np.sqrt(np.convolve(a ** 2, np.ones(960) / 960, 'same')); vivo = np.flatnonzero(e > .008); a = a[max(0, vivo[0] - 700):vivo[-1] + 1500]; e = np.sqrt(np.convolve(a ** 2, np.ones(1200) / 1200, 'same')); d = len(a) / R
-                peso = [len(re.sub(r'[ˈˌ ]', '', x)) + 2.5 * len(re.findall(r'[,.!?:;]', x)) for x in fs]; ac = np.cumsum([0] + peso) / sum(peso) * d; deixas = [t]
-                for x in ac[1:-1]:   # a deixa cai na pausa mais funda perto do ponto previsto
-                    i0, i1 = int(max(.05, x - .4) * R), int(min(d - .05, x + .4) * R); z = e[i0:i1] + .02 * abs(np.arange(i0, i1) / R - x); deixas.append(t + max((i0 + int(z.argmin())) / R + .05, deixas[-1] - t + .1))
+                partes = [p.strip() for p in f.split('|')]
+                if pronta: a, _ = sf.read(longa / f'{nf:02}.wav'); d = len(a) / R; deixas = [t + x for x in pronta[nf]]; nf += 1
+                else:
+                    fs = [fonemas(k, p) for p in partes]; ph = ' '.join(fs); h = guarda / (hashlib.sha1((r['voz'] + ph).encode()).hexdigest()[:16] + '.wav')
+                    if not h.exists(): a, _ = k.create(ph, voice=r['voz'], speed=.97, lang='pt-br', is_phonemes=True); sf.write(h, a, R)
+                    a, _ = sf.read(h); e = np.sqrt(np.convolve(a ** 2, np.ones(960) / 960, 'same')); vivo = np.flatnonzero(e > .008); a = a[max(0, vivo[0] - 700):vivo[-1] + 1500]; e = np.sqrt(np.convolve(a ** 2, np.ones(1200) / 1200, 'same')); d = len(a) / R
+                    peso = [len(re.sub(r'[ˈˌ ]', '', x)) + 2.5 * len(re.findall(r'[,.!?:;]', x)) for x in fs]; ac = np.cumsum([0] + peso) / sum(peso) * d; deixas = [t]
+                    for x in ac[1:-1]:   # a deixa cai na pausa mais funda perto do ponto previsto
+                        i0, i1 = int(max(.05, x - .4) * R), int(min(d - .05, x + .4) * R); z = e[i0:i1] + .02 * abs(np.arange(i0, i1) / R - x); deixas.append(t + max((i0 + int(z.argmin())) / R + .05, deixas[-1] - t + .1))
                 falas.append([round(x, 3) for x in deixas]); pedacos.append((t, a))
                 for i, p in enumerate(partes):   # legenda: até 80 letras por vez, cortada em pontuação
                     ini = deixas[i]; fim = deixas[i + 1] if i + 1 < len(partes) else t + d; ls = ['']

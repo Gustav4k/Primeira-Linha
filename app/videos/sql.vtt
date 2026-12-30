@@ -1,142 +1,145 @@
 WEBVTT
 
-00:00:01.500 --> 00:00:03.325
+00:00:01.500 --> 00:00:03.473
 Quando você procura uma música,
 
-00:00:03.325 --> 00:00:04.840
+00:00:03.473 --> 00:00:04.938
 abre uma conversa antiga
 
-00:00:04.840 --> 00:00:06.959
+00:00:04.938 --> 00:00:07.350
 ou olha o seu histórico de compras,
 
-00:00:06.959 --> 00:00:09.110
+00:00:07.350 --> 00:00:09.306
 alguém fez uma pergunta a uma tabela.
 
-00:00:09.490 --> 00:00:12.008
+00:00:09.686 --> 00:00:12.091
 A língua dessa pergunta se chama SQL.
 
-00:00:13.688 --> 00:00:16.915
+00:00:13.771 --> 00:00:16.751
 Os dados moram em tabelas, parecidas com planilhas.
 
-00:00:17.295 --> 00:00:21.018
+00:00:17.131 --> 00:00:21.327
 Cada coluna guarda um tipo de informação: aqui, os artistas.
 
-00:00:21.398 --> 00:00:24.485
+00:00:21.707 --> 00:00:25.658
 E cada linha é uma coisa: aqui, uma música inteira.
 
-00:00:24.485 --> 00:00:27.394
+00:00:25.658 --> 00:00:29.382
 Um aplicativo grande tem milhões de linhas assim.
 
-00:00:29.074 --> 00:00:33.835
+00:00:31.062 --> 00:00:36.155
 A pergunta mais simples é esta: selecione título e ano, da tabela músicas.
 
-00:00:34.215 --> 00:00:39.193
+00:00:36.535 --> 00:00:43.363
 E as outras colunas saem de cena. Repare: você diz o que quer, e não como procurar.
 
-00:00:39.193 --> 00:00:40.141
+00:00:43.363 --> 00:00:44.664
 O banco se vira.
 
-00:00:41.821 --> 00:00:46.220
+00:00:46.344 --> 00:00:51.999
 Quer só as antigas? Acrescente o where, que quer dizer "onde".
 
-00:00:46.220 --> 00:00:48.315
+00:00:51.999 --> 00:00:54.692
 Onde o ano for menor que 1980.
 
-00:00:48.695 --> 00:00:53.067
+00:00:55.072 --> 00:01:00.341
 É uma peneira. O banco olha linha por linha, e só passa quem cumpre a condição.
 
-00:00:54.747 --> 00:00:57.403
+00:01:02.021 --> 00:01:04.953
 E as mais tocadas? Order by coloca em ordem,
 
-00:00:57.403 --> 00:01:00.001
+00:01:04.953 --> 00:01:07.820
 e o desc quer dizer "do maior para o menor".
 
-00:01:00.381 --> 00:01:02.160
+00:01:08.200 --> 00:01:09.525
 Olha elas trocando de lugar.
 
-00:01:02.540 --> 00:01:06.688
+00:01:09.905 --> 00:01:14.695
 Com limit três, ficam só as três primeiras. Acabou de nascer um ranking.
 
-00:01:08.368 --> 00:01:14.722
+00:01:16.375 --> 00:01:23.370
 A ideia é antiga. Em 1970, o matemático Edgar Codd propôs guardar tudo em tabelas.
 
-00:01:15.102 --> 00:01:21.318
+00:01:23.750 --> 00:01:30.767
 Em 1974, Donald Chamberlin e Raymond Boyce criaram a linguagem, dentro da IBM.
 
-00:01:21.698 --> 00:01:24.803
+00:01:31.147 --> 00:01:33.595
 Em 1986, ela virou padrão.
 
-00:01:25.183 --> 00:01:26.979
+00:01:33.975 --> 00:01:35.572
 E em 2000 nasceu o SQLite,
 
-00:01:26.979 --> 00:01:31.103
+00:01:35.572 --> 00:01:39.238
 um banco pequenino que hoje mora em praticamente todo celular.
 
-00:01:32.783 --> 00:01:35.943
+00:01:40.918 --> 00:01:46.274
 Agora, o superpoder. Uma tabela guarda os artistas.
 
-00:01:35.943 --> 00:01:37.430
+00:01:46.274 --> 00:01:47.924
 Outra guarda as músicas.
 
-00:01:37.810 --> 00:01:41.878
+00:01:48.304 --> 00:01:52.527
 A música não repete o nome do artista: ela guarda só o número dele.
 
-00:01:42.258 --> 00:01:45.109
+00:01:52.907 --> 00:01:55.768
 Com join, as duas se encontram por esse número,
 
-00:01:45.109 --> 00:01:46.678
+00:01:55.768 --> 00:01:57.237
 e a resposta vem completa.
 
-00:01:47.058 --> 00:01:50.618
+00:01:57.617 --> 00:02:00.503
 Se o artista mudar de nome, você corrige em um lugar só.
 
-00:01:52.298 --> 00:01:56.680
+00:02:02.183 --> 00:02:08.229
 SQL também muda dados. Update, na tabela músicas, coloque zero.
 
-00:01:57.060 --> 00:01:58.964
+00:02:08.609 --> 00:02:10.899
 Onde o título for Aquarela.
 
-00:01:59.344 --> 00:02:02.229
+00:02:11.279 --> 00:02:15.379
 Essa última linha salva empregos. Sem o where,
 
-00:02:02.229 --> 00:02:05.299
+00:02:15.379 --> 00:02:19.739
 a mudança vale para todas as músicas. Para sempre.
 
-00:02:06.979 --> 00:02:09.902
+00:02:21.419 --> 00:02:24.320
 Um hábito de quem é cuidadoso: antes de mudar,
 
-00:02:09.902 --> 00:02:13.968
-faça um select com o mesmo filtro, olhe o que apareceu, e só então mude.
+00:02:24.320 --> 00:02:27.800
+faça um select com o mesmo filtro, olhe o que apareceu,
 
-00:02:15.648 --> 00:02:17.094
+00:02:27.800 --> 00:02:29.185
+e só então mude.
+
+00:02:30.865 --> 00:02:32.725
 Ele está nas lojas,
 
-00:02:17.474 --> 00:02:19.345
+00:02:33.105 --> 00:02:34.824
 nos aplicativos do celular,
 
-00:02:19.725 --> 00:02:21.417
+00:02:35.204 --> 00:02:37.033
 nos placares de jogos
 
-00:02:21.797 --> 00:02:23.674
+00:02:37.413 --> 00:02:39.513
 e nos relatórios das empresas.
 
-00:02:23.674 --> 00:02:27.125
+00:02:39.513 --> 00:02:43.373
 Saber fazer uma boa pergunta serve em qualquer profissão.
 
-00:02:28.805 --> 00:02:30.982
+00:02:45.053 --> 00:02:49.174
 Leve estas quatro: select escolhe,
 
-00:02:31.362 --> 00:02:32.363
+00:02:49.554 --> 00:02:50.768
 where filtra,
 
-00:02:32.743 --> 00:02:34.210
+00:02:51.148 --> 00:02:52.827
 order by organiza,
 
-00:02:34.590 --> 00:02:35.778
+00:02:53.207 --> 00:02:54.374
 e join junta.
 
-00:02:37.458 --> 00:02:41.646
+00:02:56.054 --> 00:03:01.462
 As tabelas estão esperando no aplicativo. O que você vai perguntar?
 
-00:02:41.646 --> 00:02:42.755
+00:03:01.462 --> 00:03:02.894
 Agora é a sua vez.

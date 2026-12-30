@@ -1,7 +1,7 @@
 {
   "name": "primeira-linha",
   "productName": "Primeira Linha",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Aprenda a programar do zero, escrevendo. 12 linguagens que rodam no próprio app, aulas, ajudas e vídeos.",
   "main": "src/main.js",
   "author": "Gustav4k",

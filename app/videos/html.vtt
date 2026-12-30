@@ -1,151 +1,154 @@
 WEBVTT
 
-00:00:01.500 --> 00:00:03.561
+00:00:01.500 --> 00:00:03.861
 Toda página que você já abriu na vida
 
-00:00:03.561 --> 00:00:04.957
+00:00:03.861 --> 00:00:05.589
 tem uma coisa em comum.
 
-00:00:04.957 --> 00:00:08.218
+00:00:05.589 --> 00:00:08.833
 Por baixo das cores e dos vídeos, existe um esqueleto.
 
-00:00:08.598 --> 00:00:10.929
+00:00:09.213 --> 00:00:11.802
 Esse esqueleto se chama HTML.
 
-00:00:12.609 --> 00:00:15.855
+00:00:13.482 --> 00:00:17.013
 A sigla quer dizer linguagem de marcação de hipertexto.
 
-00:00:16.235 --> 00:00:19.721
+00:00:17.393 --> 00:00:21.270
 O nome assusta, mas a ideia é simples: você marca o que é o quê.
 
-00:00:21.401 --> 00:00:22.979
+00:00:22.950 --> 00:00:24.650
 Pense em um texto comum.
 
-00:00:22.979 --> 00:00:25.253
+00:00:24.650 --> 00:00:27.137
 Você cola uma etiqueta: isto é um título.
 
-00:00:25.633 --> 00:00:27.900
+00:00:27.517 --> 00:00:29.718
 Outra etiqueta: isto é um parágrafo.
 
-00:00:28.280 --> 00:00:31.085
+00:00:30.098 --> 00:00:33.708
 Mais uma: isto é uma imagem. E isto, um botão.
 
-00:00:31.465 --> 00:00:34.197
+00:00:34.088 --> 00:00:37.058
 O navegador lê as etiquetas e monta a página.
 
-00:00:35.877 --> 00:00:40.288
+00:00:38.738 --> 00:00:43.430
 Tudo começou em um laboratório de física na Suíça, em 1989.
 
-00:00:40.288 --> 00:00:45.065
+00:00:43.430 --> 00:00:48.512
 Tim Berners-Lee queria que cientistas compartilhassem documentos.
 
-00:00:45.445 --> 00:00:50.375
+00:00:48.892 --> 00:00:54.306
 Em 1991, o primeiro site do mundo foi ao ar. Só texto e links.
 
-00:00:50.755 --> 00:00:55.086
+00:00:54.686 --> 00:00:58.688
 Em 1993, a linguagem ganhou uma descrição formal.
 
-00:00:55.466 --> 00:01:00.596
+00:00:59.068 --> 00:01:03.033
 E em 2014, o HTML5 trouxe vídeo e som direto na página.
 
-00:01:02.276 --> 00:01:06.684
+00:01:04.713 --> 00:01:09.004
 Vamos escrever. Uma marca começa com o sinal de menor e termina com o de maior.
 
-00:01:07.064 --> 00:01:10.717
+00:01:09.384 --> 00:01:14.259
 Quase toda marca abre e depois fecha. A que fecha tem uma barra.
 
-00:01:10.717 --> 00:01:13.021
+00:01:14.259 --> 00:01:17.334
 É como um sanduíche: o texto é o recheio.
 
-00:01:13.401 --> 00:01:16.182
+00:01:17.714 --> 00:01:21.494
 h1 é o título principal. P é um parágrafo.
 
-00:01:16.562 --> 00:01:18.543
+00:01:21.874 --> 00:01:23.474
 E é assim que aparece no navegador.
 
-00:01:20.223 --> 00:01:23.383
+00:01:25.154 --> 00:01:29.108
 Algumas marcas pedem detalhes. A marca A cria um link.
 
-00:01:23.763 --> 00:01:26.078
+00:01:29.488 --> 00:01:31.885
 O detalhe href diz para onde ele leva.
 
-00:01:26.078 --> 00:01:28.868
+00:01:31.885 --> 00:01:34.774
 Foi essa marca que costurou a internet inteira.
 
-00:01:29.248 --> 00:01:31.141
+00:01:35.154 --> 00:01:37.685
 A marca img mostra uma imagem.
 
-00:01:31.521 --> 00:01:36.040
+00:01:38.065 --> 00:01:42.564
 E o alt descreve a imagem para quem não enxerga, ou quando ela não carrega.
 
-00:01:36.040 --> 00:01:36.872
+00:01:42.564 --> 00:01:43.393
 Capriche nele.
 
-00:01:38.552 --> 00:01:40.864
+00:01:45.073 --> 00:01:47.212
 Marcas podem morar dentro de outras.
 
-00:01:40.864 --> 00:01:43.887
-A página tem um cabeçalho, um conteúdo e um rodapé.
+00:01:47.212 --> 00:01:48.944
+A página tem um cabeçalho, um conteúdo
 
-00:01:44.267 --> 00:01:46.849
+00:01:48.944 --> 00:01:50.693
+e um rodapé.
+
+00:01:51.073 --> 00:01:53.681
 Dentro do cabeçalho, um título e um menu.
 
-00:01:46.849 --> 00:01:49.537
+00:01:53.681 --> 00:01:56.729
 Dentro do conteúdo, textos, fotos e botões.
 
-00:01:49.917 --> 00:01:51.955
+00:01:57.109 --> 00:01:59.495
 É uma árvore. E, como em toda árvore,
 
-00:01:51.955 --> 00:01:54.906
+00:01:59.495 --> 00:02:02.948
 o que você fizer com um galho vale para as folhas dele.
 
-00:01:56.586 --> 00:01:58.981
+00:02:04.628 --> 00:02:07.120
 Olha uma lista. Primeiro, um título menor.
 
-00:01:59.361 --> 00:02:01.250
+00:02:07.500 --> 00:02:09.176
 Depois, UL abre a lista.
 
-00:02:01.630 --> 00:02:06.302
+00:02:09.556 --> 00:02:14.410
 E cada LI é um item, dentro dela. O espaço no começo não é obrigatório,
 
-00:02:06.302 --> 00:02:07.729
+00:02:14.410 --> 00:02:15.894
 mas ajuda muito a ler.
 
-00:02:08.109 --> 00:02:09.775
+00:02:16.274 --> 00:02:18.213
 Pronto: a agenda da banda.
 
-00:02:11.455 --> 00:02:13.561
+00:02:19.893 --> 00:02:21.885
 O HTML trabalha em trio.
 
-00:02:13.561 --> 00:02:15.465
+00:02:21.885 --> 00:02:23.802
 Ele diz o que existe na página.
 
-00:02:15.465 --> 00:02:17.615
+00:02:23.802 --> 00:02:26.183
 O CSS diz como aquilo aparece.
 
-00:02:17.615 --> 00:02:19.746
+00:02:26.183 --> 00:02:28.185
 E o JavaScript diz o que aquilo faz.
 
-00:02:21.426 --> 00:02:24.046
+00:02:29.865 --> 00:02:32.013
 O tropeço mais comum é esquecer de fechar.
 
-00:02:24.426 --> 00:02:27.893
+00:02:32.393 --> 00:02:35.731
 Sem a barra do h1, o navegador acha que o título continua,
 
-00:02:27.893 --> 00:02:32.183
+00:02:35.731 --> 00:02:39.862
 e a página inteira fica gigante. Ele não dá erro. Ele só tenta adivinhar.
 
-00:02:32.563 --> 00:02:36.074
+00:02:40.242 --> 00:02:44.695
 Se algo ficou estranho, confira se cada marca tem o seu par.
 
-00:02:37.754 --> 00:02:40.700
+00:02:46.375 --> 00:02:49.558
 Três ideias para levar: marque o que cada coisa é.
 
-00:02:41.080 --> 00:02:42.162
+00:02:49.938 --> 00:02:50.889
 Abra e feche.
 
-00:02:42.542 --> 00:02:44.290
+00:02:51.269 --> 00:02:52.926
 E coloque um dentro do outro.
 
-00:02:45.970 --> 00:02:50.458
+00:02:54.606 --> 00:03:00.371
 Com cinco marcas você já faz uma página de verdade. Agora é a sua vez.

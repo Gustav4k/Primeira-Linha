@@ -1,151 +1,154 @@
 WEBVTT
 
-00:00:01.500 --> 00:00:03.973
+00:00:01.500 --> 00:00:05.452
 A mesma página pode ser um jornal, uma festa
 
-00:00:03.973 --> 00:00:05.437
+00:00:05.452 --> 00:00:07.230
 ou uma nave espacial.
 
-00:00:05.437 --> 00:00:07.932
+00:00:07.230 --> 00:00:10.413
 O texto não mudou. Quem mudou foi a roupa.
 
-00:00:08.312 --> 00:00:10.843
+00:00:10.793 --> 00:00:13.981
 E a roupa da internet se chama CSS.
 
-00:00:12.523 --> 00:00:17.725
+00:00:15.661 --> 00:00:22.321
 Toda regra de CSS tem duas partes. Primeiro, você escolhe quem vai mudar. Aqui,
 
-00:00:17.725 --> 00:00:19.026
+00:00:22.321 --> 00:00:23.986
 todos os títulos h1.
 
-00:00:19.406 --> 00:00:22.562
+00:00:24.366 --> 00:00:28.438
 Depois, entre chaves, você descreve. Cor: tomate.
 
-00:00:22.942 --> 00:00:27.444
+00:00:28.818 --> 00:00:34.455
 Tamanho da letra: sessenta e quatro pixels. Cada linha tem um nome, dois-pontos,
 
-00:00:27.444 --> 00:00:28.945
+00:00:34.455 --> 00:00:36.334
 um valor e ponto e vírgula.
 
-00:00:29.325 --> 00:00:30.871
+00:00:36.714 --> 00:00:38.231
 E o título obedece.
 
-00:00:32.551 --> 00:00:38.179
+00:00:39.911 --> 00:00:46.687
 No começo da internet, cor e tamanho ficavam misturados com o texto. Em 1994,
 
-00:00:38.179 --> 00:00:42.291
+00:00:46.687 --> 00:00:51.639
 o norueguês Håkon Wium Lie propôs separar as duas coisas.
 
-00:00:42.671 --> 00:00:45.086
+00:00:52.019 --> 00:00:54.706
 Dois anos depois, saiu a primeira versão.
 
-00:00:45.466 --> 00:00:50.597
+00:00:55.086 --> 00:01:00.712
 Por volta de 2012, com os celulares, as páginas aprenderam a mudar de forma.
 
-00:00:50.977 --> 00:00:56.087
+00:01:01.092 --> 00:01:07.624
 E em 2017, o grid deixou montar páginas como quem arruma uma revista.
 
-00:00:57.767 --> 00:01:01.597
+00:01:09.304 --> 00:01:14.041
 Aqui está o maior segredo do CSS: tudo na página é uma caixa.
 
-00:01:01.977 --> 00:01:03.676
+00:01:14.421 --> 00:01:16.149
 No meio, fica o conteúdo.
 
-00:01:04.056 --> 00:01:08.588
+00:01:16.529 --> 00:01:21.735
 Em volta dele, o padding: um espaço por dentro, como o recheio de um casaco.
 
-00:01:08.968 --> 00:01:10.305
+00:01:22.115 --> 00:01:23.402
 Depois, a borda.
 
-00:01:10.685 --> 00:01:13.742
+00:01:23.782 --> 00:01:27.464
 E por fora, a margem, que afasta uma caixa da outra.
 
-00:01:14.122 --> 00:01:16.471
+00:01:27.844 --> 00:01:30.339
 Quando algo não encaixa na sua página,
 
-00:01:16.471 --> 00:01:19.543
+00:01:30.339 --> 00:01:33.601
 quase sempre a resposta está em uma dessas camadas.
 
-00:01:21.223 --> 00:01:25.618
+00:01:35.281 --> 00:01:40.289
 Como escolher quem muda? Pelo nome da marca, você pega todos daquele tipo.
 
-00:01:25.998 --> 00:01:30.378
+00:01:40.669 --> 00:01:45.607
 Com um ponto, você pega uma classe: só os elementos que têm aquela etiqueta.
 
-00:01:30.758 --> 00:01:34.226
+00:01:45.987 --> 00:01:50.031
 E com o jogo da velha, um id: um elemento único na página.
 
-00:01:35.906 --> 00:01:39.961
+00:01:51.711 --> 00:01:56.806
 Durante anos, centralizar uma caixa foi piada entre programadores.
 
-00:01:39.961 --> 00:01:41.241
+00:01:56.806 --> 00:01:58.050
 Hoje existe o flex.
 
-00:01:41.621 --> 00:01:43.447
+00:01:58.430 --> 00:02:00.752
 Você diz: display flex.
 
-00:01:43.447 --> 00:01:45.201
+00:02:00.752 --> 00:02:02.412
 E os itens ficam lado a lado.
 
-00:01:45.581 --> 00:01:47.355
+00:02:02.792 --> 00:02:04.711
 Quer espaço entre eles? Gap.
 
-00:01:47.735 --> 00:01:50.190
+00:02:05.091 --> 00:02:07.986
 Quer no centro? Justify content, center.
 
-00:01:50.570 --> 00:01:54.524
+00:02:08.366 --> 00:02:13.317
 Quer em coluna? Muda a direção. O navegador faz a conta para você.
 
-00:01:56.204 --> 00:01:59.492
+00:02:14.997 --> 00:02:19.197
 O CSS também se mexe. Este botão é dourado.
 
-00:01:59.872 --> 00:02:04.297
+00:02:19.577 --> 00:02:24.388
 E quando o mouse passa por cima, ele fica cor de tomate e cresce um pouco.
 
-00:02:04.677 --> 00:02:09.162
+00:02:24.768 --> 00:02:30.079
 A linha do transition é que faz a mudança ser suave. Sem ela, seria um susto.
 
-00:02:10.842 --> 00:02:14.455
-Sua página vai aparecer em um monitor enorme, em um tablet
+00:02:31.759 --> 00:02:33.170
+Sua página vai aparecer
 
-00:02:14.455 --> 00:02:15.829
-e em um celular pequeno.
+00:02:33.170 --> 00:02:37.013
+em um monitor enorme, em um tablet e em um celular pequeno.
 
-00:02:16.209 --> 00:02:18.082
+00:02:37.393 --> 00:02:39.448
 Com a regra media, você diz:
 
-00:02:18.082 --> 00:02:21.193
+00:02:39.448 --> 00:02:42.855
 se a tela for estreita, coloque tudo em uma coluna só.
 
-00:02:21.573 --> 00:02:24.652
+00:02:43.235 --> 00:02:46.741
 É a mesma página, com a roupa certa para cada lugar.
 
-00:02:26.332 --> 00:02:29.308
+00:02:48.421 --> 00:02:51.765
 Se uma regra não funcionou, procure o ponto e vírgula.
 
-00:02:29.688 --> 00:02:33.790
+00:02:52.145 --> 00:02:56.758
 Quando ele falta, o navegador junta as duas linhas, não entende nada
 
-00:02:33.790 --> 00:02:35.223
+00:02:56.758 --> 00:02:58.135
 e ignora tudo em silêncio.
 
-00:02:35.603 --> 00:02:38.179
+00:02:58.515 --> 00:03:01.481
 Um símbolo de nada, e pronto: tudo volta.
 
-00:02:39.859 --> 00:02:43.607
-E olha: ninguém sabe todas as propriedades. Não precisa decorar.
+00:03:03.161 --> 00:03:06.381
+E olha: ninguém sabe todas as propriedades.
 
-00:02:43.607 --> 00:02:45.863
-Troque um valor, olhe, e troque de novo.
+00:03:06.381 --> 00:03:09.077
+Não precisa decorar. Troque um valor,
 
-00:02:47.543 --> 00:02:49.842
+00:03:09.077 --> 00:03:10.544
+olhe, e troque de novo.
+
+00:03:12.224 --> 00:03:15.298
 Então: escolha quem muda e descreva como.
 
-00:02:50.222 --> 00:02:52.063
+00:03:15.678 --> 00:03:17.433
 Lembre que tudo é uma caixa.
 
-00:02:52.443 --> 00:02:54.631
+00:03:17.813 --> 00:03:19.858
 E deixe o flex alinhar por você.
 
-00:02:56.311 --> 00:03:00.703
+00:03:21.538 --> 00:03:28.075
 Pegue uma página sem graça e dê uma roupa nova para ela. Agora é a sua vez.

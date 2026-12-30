@@ -18,4 +18,4 @@ def montar(L):
 for L in sys.argv[1:] or [l for l in TODAS if (AQUI / 'saida' / l / 'imagem.h264').exists()]:
     v = montar(L); (PRONTOS / f'{L}.json').write_text(json.dumps(v, ensure_ascii=False), 'utf8'); print(L, f"{v['duracao']} s, {v['tamanho'] / 1e6:.1f} MB, {len(v['capitulos'])} capítulos", flush=True)
 vs = {l: json.loads((PRONTOS / f'{l}.json').read_text('utf8')) for l in TODAS if (PRONTOS / f'{l}.json').exists()}
-(APP / 'videos.json').write_text(json.dumps({'release': 'videos-v1', 'videos': vs}, ensure_ascii=False, indent=1) + '\n', 'utf8', newline='\n')
+(APP / 'videos.json').write_text(json.dumps({'release': 'videos-v2', 'videos': vs}, ensure_ascii=False, indent=1) + '\n', 'utf8', newline='\n')

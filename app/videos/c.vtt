@@ -1,163 +1,169 @@
 WEBVTT
 
-00:00:01.500 --> 00:00:04.387
+00:00:01.500 --> 00:00:05.083
 O sistema do seu computador, o do seu celular,
 
-00:00:04.387 --> 00:00:05.778
+00:00:05.083 --> 00:00:07.429
 e até o do roteador da sua casa
 
-00:00:05.778 --> 00:00:08.447
+00:00:07.429 --> 00:00:09.843
 têm um pedaço escrito na mesma linguagem.
 
-00:00:08.827 --> 00:00:12.558
+00:00:10.223 --> 00:00:14.907
 Ela tem uma letra só no nome, e mais de cinquenta anos. É o C.
 
-00:00:14.238 --> 00:00:18.188
+00:00:16.587 --> 00:00:20.644
 Por que esse nome? Porque antes dela existia uma linguagem chamada B.
 
-00:00:18.568 --> 00:00:22.432
+00:00:21.024 --> 00:00:26.128
 Em 1972, Dennis Ritchie criou a seguinte: C.
 
-00:00:22.812 --> 00:00:27.398
+00:00:26.508 --> 00:00:31.212
 No ano seguinte, ela foi usada para reescrever um sistema inteiro, o Unix.
 
-00:00:27.778 --> 00:00:32.127
+00:00:31.592 --> 00:00:36.633
 E em 1991, um estudante começou o Linux, em C, claro.
 
-00:00:33.807 --> 00:00:39.298
+00:00:38.313 --> 00:00:43.682
 O processador não entende palavras. Ele só entende números, ligados e desligados.
 
-00:00:39.678 --> 00:00:41.989
+00:00:44.062 --> 00:00:46.214
 O compilador pega o seu texto inteiro
 
-00:00:42.369 --> 00:00:45.963
+00:00:46.594 --> 00:00:50.872
 e traduz para essa língua. Não há intérprete no meio do caminho.
 
-00:00:45.963 --> 00:00:47.401
+00:00:50.872 --> 00:00:52.583
 Por isso o C é tão rápido.
 
-00:00:49.081 --> 00:00:52.472
+00:00:54.263 --> 00:00:57.501
 A primeira linha pede as ferramentas de mostrar coisas.
 
-00:00:52.852 --> 00:00:54.653
+00:00:57.881 --> 00:00:59.663
 Main é a porta de entrada.
 
-00:00:55.033 --> 00:00:57.257
+00:01:00.043 --> 00:01:02.109
 Aqui, uma caixa para um número inteiro.
 
-00:00:57.637 --> 00:00:59.524
+00:01:02.489 --> 00:01:04.492
 E o printf mostra o texto.
 
-00:00:59.904 --> 00:01:04.272
+00:01:04.872 --> 00:01:10.184
 O %d é uma lacuna: o número entra ali. E a \n pula de linha.
 
-00:01:04.652 --> 00:01:06.994
+00:01:10.564 --> 00:01:13.128
 Return zero avisa que deu tudo certo.
 
-00:01:07.374 --> 00:01:08.438
+00:01:13.508 --> 00:01:14.231
 E funcionou.
 
-00:01:10.118 --> 00:01:12.541
+00:01:15.911 --> 00:01:19.129
 Agora, a parte que faz o C ser famoso.
 
-00:01:12.541 --> 00:01:15.244
+00:01:19.129 --> 00:01:21.664
 Imagine a memória como uma rua muito comprida.
 
-00:01:15.624 --> 00:01:17.944
+00:01:22.044 --> 00:01:24.418
 Cada casa tem um número: o endereço.
 
-00:01:18.324 --> 00:01:20.112
+00:01:24.798 --> 00:01:26.530
 Quando você cria uma variável,
 
-00:01:20.112 --> 00:01:22.333
+00:01:26.530 --> 00:01:28.294
 ela vai morar em uma dessas casas.
 
-00:01:22.713 --> 00:01:24.094
+00:01:28.674 --> 00:01:30.121
 O sinal de &
 
-00:01:24.094 --> 00:01:26.438
+00:01:30.121 --> 00:01:32.397
 pergunta: em que endereço você mora?
 
-00:01:26.818 --> 00:01:27.308
+00:01:32.777 --> 00:01:33.576
 E um ponteiro
 
-00:01:27.308 --> 00:01:31.408
+00:01:33.576 --> 00:01:37.203
 é uma variável que guarda esse endereço, em vez de guardar um valor.
 
-00:01:31.788 --> 00:01:34.147
-Seguindo o ponteiro, você chega na casa
+00:01:37.583 --> 00:01:39.001
+Seguindo o ponteiro,
 
-00:01:34.147 --> 00:01:36.056
+00:01:39.001 --> 00:01:40.309
+você chega na casa
+
+00:01:40.309 --> 00:01:41.945
 e pode até trocar quem mora lá.
 
-00:01:37.736 --> 00:01:39.751
+00:01:43.625 --> 00:01:45.638
 Em código: a vida vale cem.
 
-00:01:40.131 --> 00:01:42.683
+00:01:46.018 --> 00:01:48.398
 O ponteiro P guarda o endereço da vida.
 
-00:01:43.063 --> 00:01:46.893
+00:01:48.778 --> 00:01:52.935
 Asterisco P quer dizer: vá até lá. E coloque setenta e cinco.
 
-00:01:47.273 --> 00:01:50.310
+00:01:53.315 --> 00:01:56.240
 Mostramos a vida, sem mexer nela diretamente.
 
-00:01:50.690 --> 00:01:54.874
+00:01:56.620 --> 00:02:00.843
 E ela mudou. Isso é o que o computador faz o tempo todo, escondido,
 
-00:01:54.874 --> 00:01:56.720
+00:02:00.843 --> 00:02:02.707
 em todas as outras linguagens.
 
-00:01:58.400 --> 00:02:01.784
-Um aviso importante: o C confia em você. Até demais.
+00:02:04.387 --> 00:02:05.865
+Um aviso importante:
 
-00:02:02.164 --> 00:02:05.956
+00:02:05.865 --> 00:02:08.258
+o C confia em você. Até demais.
+
+00:02:08.638 --> 00:02:12.442
 Se você pedir a décima casa de uma fileira de três, ele vai,
 
-00:02:05.956 --> 00:02:08.075
+00:02:12.442 --> 00:02:14.373
 e traz qualquer coisa que estiver lá.
 
-00:02:09.755 --> 00:02:13.316
+00:02:16.053 --> 00:02:20.122
 Uma fileira de valores se chama vetor. Aqui, três notas.
 
-00:02:13.696 --> 00:02:18.709
+00:02:20.502 --> 00:02:25.745
 O laço começa em zero, porque a primeira casa é a número zero. E para antes do três.
 
-00:02:19.089 --> 00:02:20.308
+00:02:26.125 --> 00:02:27.196
 Mostra uma por uma.
 
-00:02:20.688 --> 00:02:24.409
+00:02:27.576 --> 00:02:31.338
 Se fosse menor ou igual a três, ele entraria na casa do vizinho.
 
-00:02:24.409 --> 00:02:26.641
+00:02:31.338 --> 00:02:33.596
 É um dos defeitos mais comuns do mundo.
 
-00:02:28.321 --> 00:02:30.753
+00:02:35.276 --> 00:02:37.461
 Ele está dentro do Windows e do Linux,
 
-00:02:31.133 --> 00:02:33.250
+00:02:37.841 --> 00:02:39.485
 em placas que controlam robôs,
 
-00:02:33.630 --> 00:02:35.862
+00:02:39.865 --> 00:02:42.351
 em relógios, geladeiras e carros,
 
-00:02:36.242 --> 00:02:39.373
+00:02:42.731 --> 00:02:45.775
 e até o Python mais usado do mundo foi escrito em C.
 
-00:02:41.053 --> 00:02:43.982
+00:02:47.455 --> 00:02:50.326
 Guarde assim: o compilador traduz tudo antes.
 
-00:02:44.362 --> 00:02:46.259
+00:02:50.706 --> 00:02:52.578
 O & é o endereço.
 
-00:02:46.639 --> 00:02:48.323
+00:02:52.958 --> 00:02:54.288
 O asterisco vai até lá.
 
-00:02:48.703 --> 00:02:50.985
+00:02:54.668 --> 00:02:56.813
 E quem confere os limites é você.
 
-00:02:52.665 --> 00:02:57.684
+00:02:58.493 --> 00:03:03.902
 Quem entende C entende o que acontece por baixo de todo o resto. Respire fundo,
 
-00:02:57.684 --> 00:02:59.880
+00:03:03.902 --> 00:03:06.269
 e abra o editor. Agora é a sua vez.

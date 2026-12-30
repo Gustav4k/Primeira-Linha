@@ -1,151 +1,157 @@
 WEBVTT
 
-00:00:01.500 --> 00:00:03.044
+00:00:01.500 --> 00:00:03.452
 Você entra em uma loja,
 
-00:00:03.044 --> 00:00:05.142
-e ela já sabe o seu nome, o que está no carrinho
+00:00:03.452 --> 00:00:05.358
+e ela já sabe o seu nome,
 
-00:00:05.142 --> 00:00:06.682
+00:00:05.358 --> 00:00:06.904
+o que está no carrinho
+
+00:00:06.904 --> 00:00:08.386
 e o que acabou no estoque.
 
-00:00:07.062 --> 00:00:11.013
+00:00:08.765 --> 00:00:13.732
 Essa página foi montada para você, um instante antes de chegar.
 
-00:00:11.013 --> 00:00:12.803
+00:00:13.732 --> 00:00:15.983
 E talvez tenha sido pelo PHP.
 
-00:00:14.483 --> 00:00:17.196
+00:00:17.663 --> 00:00:20.853
 Veja a viagem. Tudo começa no seu navegador.
 
-00:00:17.576 --> 00:00:20.329
+00:00:21.233 --> 00:00:24.271
 Você clica, e um pedido corre até o servidor.
 
-00:00:20.709 --> 00:00:24.599
+00:00:24.651 --> 00:00:29.600
 Lá, o PHP acorda, e pergunta ao banco de dados o que tem hoje.
 
-00:00:24.979 --> 00:00:26.237
+00:00:29.980 --> 00:00:31.065
 Os dados voltam.
 
-00:00:26.617 --> 00:00:31.717
+00:00:31.445 --> 00:00:37.997
 O PHP monta a página com eles e manda para você. Tudo isso em um piscar de olhos.
 
-00:00:33.397 --> 00:00:35.273
+00:00:39.677 --> 00:00:42.074
 Essa é a grande diferença.
 
-00:00:35.273 --> 00:00:39.672
+00:00:42.074 --> 00:00:47.275
 O JavaScript da página roda no seu computador, e qualquer pessoa pode ler.
 
-00:00:40.052 --> 00:00:44.317
+00:00:47.655 --> 00:00:53.640
 O PHP roda no servidor. Você só recebe o resultado pronto. Por isso,
 
-00:00:44.317 --> 00:00:46.603
+00:00:53.640 --> 00:00:56.849
 senhas e regras importantes ficam lá.
 
-00:00:48.283 --> 00:00:54.806
+00:00:58.529 --> 00:01:06.379
 Em 1994, Rasmus Lerdorf só queria saber quem visitava o currículo dele na internet.
 
-00:00:55.186 --> 00:00:59.498
+00:01:06.759 --> 00:01:11.935
 Ele fez umas ferramentas, chamou de Personal Home Page,
 
-00:00:59.498 --> 00:01:01.962
+00:01:11.935 --> 00:01:14.893
 e em 1995 abriu para todo mundo.
 
-00:01:02.342 --> 00:01:07.625
+00:01:15.273 --> 00:01:21.640
 Em 2003, nasceu o WordPress, que até hoje move uma parte enorme dos sites do mundo.
 
-00:01:08.005 --> 00:01:11.804
+00:01:22.020 --> 00:01:26.324
 E em 2020, o PHP 8 chegou bem mais rápido.
 
-00:01:13.484 --> 00:01:18.314
+00:01:28.004 --> 00:01:34.037
 Todo código começa com esta marca. Ela avisa: daqui para a frente, é PHP.
 
-00:01:18.694 --> 00:01:22.149
+00:01:34.417 --> 00:01:38.102
 As variáveis têm uma mania: sempre começam com cifrão.
 
-00:01:22.529 --> 00:01:24.490
+00:01:38.482 --> 00:01:40.680
 O echo mostra algo na página.
 
-00:01:24.870 --> 00:01:28.325
+00:01:41.060 --> 00:01:45.545
 E, para juntar textos, o PHP usa o ponto, e não o mais.
 
-00:01:28.705 --> 00:01:30.022
+00:01:45.925 --> 00:01:46.973
 Bom dia, Belém!
 
-00:01:31.702 --> 00:01:35.617
+00:01:48.653 --> 00:01:53.324
 Agora, a especialidade da casa. Temos uma lista de produtos.
 
-00:01:35.997 --> 00:01:38.145
+00:01:53.704 --> 00:01:55.739
 Abrimos uma lista em HTML.
 
-00:01:38.525 --> 00:01:41.098
+00:01:56.119 --> 00:01:58.728
 E para cada produto, escrevemos um item.
 
-00:01:41.478 --> 00:01:42.794
+00:01:59.108 --> 00:02:00.073
 Fechamos a lista.
 
-00:01:43.174 --> 00:01:47.771
+00:02:00.453 --> 00:02:06.000
 Três produtos, três itens. Se amanhã forem três mil, o código é o mesmo.
 
-00:01:49.451 --> 00:01:52.205
-É como uma fábrica. O molde da página é um só.
+00:02:07.680 --> 00:02:09.576
+É como uma fábrica.
 
-00:01:52.585 --> 00:01:55.140
+00:02:09.576 --> 00:02:11.397
+O molde da página é um só.
+
+00:02:11.777 --> 00:02:14.539
 Entra um produto, sai uma página de caneca.
 
-00:01:55.520 --> 00:01:57.637
+00:02:14.919 --> 00:02:17.307
 Entra outro, sai uma página de boné.
 
-00:01:58.017 --> 00:02:00.797
+00:02:17.687 --> 00:02:20.645
 Entra o seu nome, e a página diz oi para você.
 
-00:02:02.477 --> 00:02:04.453
+00:02:22.325 --> 00:02:24.567
 E uma regra de ouro do servidor:
 
-00:02:04.453 --> 00:02:06.330
+00:02:24.567 --> 00:02:26.588
 nunca confie no que chega de fora.
 
-00:02:06.710 --> 00:02:09.122
+00:02:26.968 --> 00:02:29.649
 Um formulário pode trazer qualquer coisa:
 
-00:02:09.122 --> 00:02:12.382
+00:02:29.649 --> 00:02:33.921
 um texto gigante, um número negativo, uma armadilha.
 
-00:02:12.382 --> 00:02:14.114
+00:02:33.921 --> 00:02:35.882
 Confira tudo, antes de usar.
 
-00:02:15.794 --> 00:02:17.549
+00:02:37.562 --> 00:02:39.117
 Consegue ver o problema aqui?
 
-00:02:17.929 --> 00:02:21.065
+00:02:39.497 --> 00:02:42.914
 O nome da variável apareceu na tela, em vez do valor.
 
-00:02:21.445 --> 00:02:25.008
+00:02:43.294 --> 00:02:47.237
 As aspas simples não olham para dentro. Troque pelas duplas,
 
-00:02:25.388 --> 00:02:26.724
+00:02:47.617 --> 00:02:48.777
 e o nove aparece.
 
-00:02:28.404 --> 00:02:30.823
+00:02:50.457 --> 00:02:52.712
 Ele está em blogs feitos com WordPress,
 
-00:02:31.203 --> 00:02:32.712
+00:02:53.092 --> 00:02:54.300
 em lojas virtuais,
 
-00:02:33.092 --> 00:02:34.612
+00:02:54.680 --> 00:02:56.059
 e na Wikipédia inteira.
 
-00:02:36.292 --> 00:02:38.346
+00:02:57.739 --> 00:03:00.142
 Para guardar: ele roda no servidor.
 
-00:02:38.726 --> 00:02:40.634
+00:03:00.522 --> 00:03:02.181
 Tem cifrão em toda variável.
 
-00:02:41.014 --> 00:02:43.529
+00:03:02.561 --> 00:03:04.900
 Monta HTML a partir de dados.
 
-00:02:43.909 --> 00:02:45.994
+00:03:05.280 --> 00:03:07.111
 E desconfia de tudo o que chega.
 
-00:02:47.674 --> 00:02:52.479
+00:03:08.791 --> 00:03:14.661
 Você já viu muitas páginas por fora. Agora é a sua vez de montar uma por dentro.

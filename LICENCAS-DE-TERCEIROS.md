@@ -37,7 +37,7 @@ Todas sob a SIL Open Font License 1.1, com o texto no fim deste arquivo.
 
 ## Som dos vídeos
 
-- Voz: Kokoro-82M (Apache-2.0), https://huggingface.co/hexgrad/Kokoro-82M. Só foi usada para gravar; não vem no app.
+- Vozes: geradas por inteligência artificial pelo Speko (https://speko.com), com vozes da Microsoft Azure (JavaScript, Go, HTML e SQL), da Soniox (Python e Java), da OpenAI (C, C++, CSS e PHP) e da xAI (C# e TypeScript).
 - Baixo, guitarra e percussão: gravações CC0 (domínio público) de https://github.com/sgossner/VCSL, https://github.com/sfzinstruments/karoryfer.swagbass e https://github.com/sfzinstruments/karoryfer.emilyguitar
 
 ## Textos das licenças

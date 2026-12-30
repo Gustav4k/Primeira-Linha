@@ -17,7 +17,7 @@ App para Windows que ensina a programar do zero, em português. Você lê um pou
 ## O que tem
 
 - **12 linguagens e 95 aulas:** JavaScript, Python, HTML, CSS, TypeScript, SQL, Java, C, C++, C#, PHP e Go. O código roda no seu computador, sem conta e sem internet.
-- **12 vídeos narrados**, de 2 min 43 s a 3 min 15 s, com legendas e capítulos: de onde a linguagem veio, para que serve e como é a cara dela.
+- **12 vídeos narrados**, de 2 min 48 s a 3 min 42 s, com legendas e capítulos: de onde a linguagem veio, para que serve e como é a cara dela.
 - **Ajuda sem entregar o jogo:** três dicas, uma de cada vez, explicação de cada palavra do seu código e erros traduzidos, com a linha. A resposta comentada só aparece se você confirmar.
 - **Rascunho** para escrever o que quiser nas 12 linguagens, e **dicionário** com as palavras de cada uma.
 - **Ajustes para quase tudo:** 7 temas, cor de destaque, letras, cantos, tamanho, animações, fundo, sons e editor.

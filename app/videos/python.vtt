@@ -1,169 +1,175 @@
 WEBVTT
 
-00:00:01.500 --> 00:00:06.305
+00:00:01.500 --> 00:00:06.546
 Existe uma linguagem de programação que parece uma lista de tarefas escrita à mão.
 
-00:00:06.685 --> 00:00:08.834
+00:00:06.926 --> 00:00:09.470
 Poucos símbolos, poucas regras
 
-00:00:08.834 --> 00:00:10.915
+00:00:09.470 --> 00:00:12.953
 e muita coisa pronta. O nome dela é Python.
 
-00:00:12.595 --> 00:00:16.229
+00:00:14.633 --> 00:00:18.837
 Em muitas linguagens, você precisa abrir e fechar chaves,
 
-00:00:16.229 --> 00:00:18.687
+00:00:18.837 --> 00:00:21.283
 e terminar cada linha com ponto e vírgula.
 
-00:00:19.067 --> 00:00:22.904
+00:00:21.663 --> 00:00:25.933
 No Python, quem organiza o código é o espaço no começo da linha.
 
-00:00:24.584 --> 00:00:26.254
+00:00:27.613 --> 00:00:29.824
 Funciona como uma escada.
 
-00:00:26.254 --> 00:00:29.030
+00:00:29.824 --> 00:00:32.606
 O que está encostado na parede acontece sempre.
 
-00:00:29.410 --> 00:00:31.073
+00:00:32.986 --> 00:00:34.945
 O que está um degrau para dentro
 
-00:00:31.073 --> 00:00:32.607
+00:00:34.945 --> 00:00:36.254
 pertence à linha de cima.
 
-00:00:32.987 --> 00:00:34.483
+00:00:36.633 --> 00:00:38.422
 Dois degraus para dentro,
 
-00:00:34.483 --> 00:00:38.698
+00:00:38.422 --> 00:00:43.664
 pertence ao degrau anterior. Só de olhar, você já vê quem manda em quem.
 
-00:00:40.378 --> 00:00:42.934
+00:00:45.344 --> 00:00:48.205
 A história começa no Natal de 1989.
 
-00:00:42.934 --> 00:00:48.400
+00:00:48.205 --> 00:00:54.324
 O holandês Guido van Rossum queria um projeto para passar o tempo nas férias.
 
-00:00:48.780 --> 00:00:53.137
+00:00:54.704 --> 00:00:59.295
 Em 1991, ele publicou a primeira versão para o mundo.
 
-00:00:53.517 --> 00:00:56.986
+00:00:59.675 --> 00:01:04.011
 Em 2008, veio o Python 3, que é o que usamos hoje.
 
-00:00:57.366 --> 00:01:01.147
+00:01:04.391 --> 00:01:08.019
 E em 2020, a versão antiga se aposentou de vez.
 
-00:01:02.827 --> 00:01:05.689
-E o nome vem da cobra? Não! Vem do Monty Python,
+00:01:09.699 --> 00:01:12.491
+E o nome vem da cobra? Não!
 
-00:01:05.689 --> 00:01:07.776
+00:01:12.491 --> 00:01:14.322
+Vem do Monty Python,
+
+00:01:14.322 --> 00:01:16.520
 um grupo de humor inglês que ele adorava.
 
-00:01:09.456 --> 00:01:13.726
+00:01:18.200 --> 00:01:23.337
 Olha que curtinho. Você escreve o nome da caixa, o sinal de igual e o valor.
 
-00:01:14.106 --> 00:01:16.581
+00:01:23.717 --> 00:01:26.945
 Depois, print, que mostra o que você pedir.
 
-00:01:16.961 --> 00:01:19.513
+00:01:27.325 --> 00:01:30.298
 Pronto. Um programa inteiro em duas linhas.
 
-00:01:21.193 --> 00:01:24.806
+00:01:31.978 --> 00:01:35.951
 Agora, uma decisão. A temperatura é trinta e quatro graus.
 
-00:01:25.186 --> 00:01:27.552
+00:01:36.331 --> 00:01:38.720
 Se for maior que trinta, dois-pontos.
 
-00:01:27.932 --> 00:01:31.656
+00:01:39.100 --> 00:01:43.176
 Esses dois-pontos avisam: o que vem a seguir, com quatro espaços,
 
-00:01:31.656 --> 00:01:32.785
+00:01:43.176 --> 00:01:44.411
 está dentro do "se".
 
-00:01:33.165 --> 00:01:38.393
+00:01:44.791 --> 00:01:50.501
 Viu a escada? As duas linhas estão no mesmo degrau, então as duas acontecem juntas.
 
-00:01:38.773 --> 00:01:40.651
+00:01:50.881 --> 00:01:52.830
 E o else cuida do outro caso.
 
-00:01:41.031 --> 00:01:43.005
+00:01:53.210 --> 00:01:55.240
 Com trinta e quatro graus, calor!
 
-00:01:44.685 --> 00:01:49.365
+00:01:56.920 --> 00:02:02.347
 Computador não se cansa. Então, em vez de escrever a mesma linha cinco vezes,
 
-00:01:49.365 --> 00:01:50.111
+00:02:02.347 --> 00:02:03.151
 use um laço.
 
-00:01:50.491 --> 00:01:52.507
+00:02:03.531 --> 00:02:06.293
 O for dá uma volta para cada número,
 
-00:01:52.507 --> 00:01:54.669
+00:02:06.293 --> 00:02:08.178
 e o range diz quantos números são.
 
-00:01:55.049 --> 00:01:59.210
+00:02:08.558 --> 00:02:15.366
 Cuidado: ele começa a contar do zero. Cinco voltas são zero, um, dois,
 
-00:01:59.210 --> 00:02:00.030
+00:02:15.366 --> 00:02:16.708
 três e quatro.
 
-00:02:01.710 --> 00:02:04.952
+00:02:18.388 --> 00:02:21.896
 Ele também passeia por listas. Aqui estão as compras.
 
-00:02:05.332 --> 00:02:07.224
+00:02:22.276 --> 00:02:23.857
 Para cada item em compras...
 
-00:02:07.604 --> 00:02:08.822
+00:02:24.237 --> 00:02:25.219
 mostre o item.
 
-00:02:09.202 --> 00:02:13.055
+00:02:25.599 --> 00:02:29.982
 Lê-se quase como português. Por isso tanta gente começa por aqui.
 
-00:02:14.735 --> 00:02:18.047
-E para que serve? Para entender dados e fazer gráficos,
+00:02:31.662 --> 00:02:33.196
+E para que serve?
 
-00:02:18.047 --> 00:02:20.054
+00:02:33.196 --> 00:02:36.004
+Para entender dados e fazer gráficos,
+
+00:02:36.004 --> 00:02:37.965
 para inteligência artificial,
 
-00:02:20.054 --> 00:02:21.676
+00:02:37.965 --> 00:02:40.024
 para pesquisas científicas,
 
-00:02:21.676 --> 00:02:24.587
+00:02:40.024 --> 00:02:43.389
 para automatizar tarefas chatas e até para sites.
 
-00:02:26.267 --> 00:02:30.755
+00:02:45.069 --> 00:02:50.213
 O segredo são as bibliotecas: código pronto, escrito por outras pessoas.
 
-00:02:31.135 --> 00:02:32.308
+00:02:50.593 --> 00:02:52.227
 Você escreve import
 
-00:02:32.308 --> 00:02:36.117
+00:02:52.227 --> 00:02:56.422
 e ganha uma ferramenta nova. Não precisa inventar tudo do zero.
 
-00:02:37.797 --> 00:02:40.634
+00:02:58.102 --> 00:03:01.356
 O tropeço clássico: juntar texto com número.
 
-00:02:41.014 --> 00:02:44.824
+00:03:01.736 --> 00:03:05.909
 O Python reclama, porque não sabe se você quer somar ou grudar.
 
-00:02:45.204 --> 00:02:48.558
+00:03:06.289 --> 00:03:10.222
 A solução é transformar o número em texto, com str.
 
-00:02:48.938 --> 00:02:49.903
+00:03:10.602 --> 00:03:11.337
 Agora sim.
 
-00:02:51.583 --> 00:02:53.459
+00:03:13.017 --> 00:03:15.369
 Resumindo: o espaço organiza,
 
-00:02:53.839 --> 00:02:54.863
+00:03:15.749 --> 00:03:16.724
 print mostra,
 
-00:02:55.243 --> 00:02:56.365
+00:03:17.104 --> 00:03:18.001
 for repete,
 
-00:02:56.745 --> 00:02:58.736
+00:03:18.381 --> 00:03:20.489
 e import traz coisas prontas.
 
-00:03:00.416 --> 00:03:05.175
+00:03:22.169 --> 00:03:28.366
 Agora feche os olhos, pense em uma tarefa chata do seu dia e abra o editor.
 
-00:03:05.175 --> 00:03:06.302
+00:03:28.366 --> 00:03:29.834
 Agora é a sua vez.

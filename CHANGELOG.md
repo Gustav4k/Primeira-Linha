@@ -2,6 +2,14 @@
 
 O que mudou em cada versão. Os instaladores estão em [Releases](https://github.com/Gustav4k/Primeira-Linha/releases).
 
+## 1.1.0 (2026-12-30)
+
+### Novo
+
+- Vozes novas nos 12 vídeos: são seis, e cada uma conta duas linguagens.
+- Animações e legendas refeitas no ritmo das vozes novas.
+- Se você já tinha baixado um vídeo, o app pede para baixar de novo, agora com a voz nova.
+
 ## 1.0.0 (2026-12-30)
 
 ### Novo
