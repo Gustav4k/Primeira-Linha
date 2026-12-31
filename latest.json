@@ -1,12 +1,12 @@
 {
-  "versao": "1.1.0",
+  "versao": "1.1.1",
   "data": "2026-12-30",
-  "tamanho": 159208275,
-  "sha256": "7aaf04febb4a50f821ecf0229adedae168ee3a49d5fece902b635f2ae5951e2d",
-  "novidades": [
-    "Vozes novas nos 12 vídeos: são seis, e cada uma conta duas linguagens.",
-    "Animações e legendas refeitas no ritmo das vozes novas.",
-    "Se você já tinha baixado um vídeo, o app pede para baixar de novo, agora com a voz nova."
-  ],
-  "correcoes": []
+  "tamanho": 159212418,
+  "sha256": "660a0d9f89a7825d037f813365e2657260f2170fbfff9c82b97513bfc4b4030d",
+  "novidades": [],
+  "correcoes": [
+    "Exercícios que aceitavam a resposta escrita na mão, sem o laço ou a conta que a aula pede. Agora o app troca os valores, roda de novo e vê se o resultado acompanha.",
+    "Quando a segunda prova falha, o app mostra o que trocou e dá uma dica.",
+    "Conferência mais exigente em algumas aulas de HTML, CSS, JavaScript, Go e Java."
+  ]
 }
