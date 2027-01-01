@@ -1,12 +1,14 @@
 {
-  "versao": "1.1.1",
-  "data": "2026-12-30",
-  "tamanho": 159212418,
-  "sha256": "660a0d9f89a7825d037f813365e2657260f2170fbfff9c82b97513bfc4b4030d",
-  "novidades": [],
+  "versao": "1.2.0",
+  "data": "2027-01-01",
+  "tamanho": 159225432,
+  "sha256": "fcb143f0a15045c73434fcb08bf7137cfacbc3fafe5bff3b28ad7efdc7a253ff",
+  "novidades": [
+    "Quadro \"Onde você precisa chegar\" nos exercícios: mostra o resultado que precisa aparecer e um código parecido, com outros nomes e valores. Não é a resposta.",
+    "Explicação de cada linha, em palavras simples, nas 95 aulas das 12 linguagens.",
+    "Botão para esconder o quadro, para quem quiser tentar sem ajuda. Também está em Ajustes."
+  ],
   "correcoes": [
-    "Exercícios que aceitavam a resposta escrita na mão, sem o laço ou a conta que a aula pede. Agora o app troca os valores, roda de novo e vê se o resultado acompanha.",
-    "Quando a segunda prova falha, o app mostra o que trocou e dá uma dica.",
-    "Conferência mais exigente em algumas aulas de HTML, CSS, JavaScript, Go e Java."
+    "\"Recomeçar\" agora tira a marca de aula feita."
   ]
 }
