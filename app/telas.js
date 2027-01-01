@@ -311,7 +311,7 @@ function telaAjustes() {
         ${escolha('codigo', 'Letra do código', nomes(CODIGOS), v => `style="font-family:${CODIGOS[v][1].replace(/"/g, "'")}"`)}
         ${regua('letra', 'Tamanho do código', 12, 26, 1, VALOR.letra)}
         ${escolha('recuo', 'Espaços do Tab', [[0, 'Do jeito da linguagem'], [2, '2'], [4, '4']])}
-        ${chave('fechar', 'Fechar parênteses e aspas sozinho')}<div data-entra>${bloco(OLA.js, 'js')}</div></section>
+        ${chave('modelo', 'Mostrar o quadro de onde chegar', 'O resultado esperado e um código parecido, com a explicação de cada linha. Desligue para tentar sem ajuda.')}${chave('fechar', 'Fechar parênteses e aspas sozinho')}<div data-entra>${bloco(OLA.js, 'js')}</div></section>
       <section><h2 data-letras>Vídeos</h2>
         ${chave('legendas', 'Mostrar legendas')}${escolha('velocidade', 'Velocidade', [[.75, '0,75x'], [1, 'Normal'], [1.25, '1,25x'], [1.5, '1,5x']])}
         <div class="acoes" data-entra><button type="button" class="discreto" id="apagar-videos">Apagar os vídeos baixados</button></div></section>

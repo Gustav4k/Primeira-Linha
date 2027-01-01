@@ -2,6 +2,18 @@
 
 O que mudou em cada versão. Os instaladores estão em [Releases](https://github.com/Gustav4k/Primeira-Linha/releases).
 
+## 1.2.0 (2027-01-01)
+
+### Novo
+
+- Quadro "Onde você precisa chegar" nos exercícios: mostra o resultado que precisa aparecer e um código parecido, com outros nomes e valores. Não é a resposta.
+- Explicação de cada linha, em palavras simples, nas 95 aulas das 12 linguagens.
+- Botão para esconder o quadro, para quem quiser tentar sem ajuda. Também está em Ajustes.
+
+### Corrigido
+
+- "Recomeçar" agora tira a marca de aula feita.
+
 ## 1.1.1 (2026-12-30)
 
 ### Corrigido

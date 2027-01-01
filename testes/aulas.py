@@ -8,6 +8,7 @@ langs = sys.argv[1:]
 with abrir() as g:
     g.evaluate('t => { window.TENTATIVAS = (0, eval)(t) }', (Path(__file__).parent / 'tentativas.js').read_text(encoding='utf8'))
     ruins = g.evaluate('''async langs => {
+      const BIBLIOTECA = "CREATE TABLE livros (id INTEGER, nome TEXT); CREATE TABLE emprestimos (livro_id INTEGER, leitor TEXT, dias INTEGER); INSERT INTO livros VALUES (1,'Iracema'); INSERT INTO emprestimos VALUES (1,'Lia',7);";
       const ruins = [], norma = t => t.split('\\n').map(l => l.trimEnd()).join('\\n').trim();
       for (const t of TRILHAS) {
         if (langs.length && !langs.includes(t.lang)) continue;
@@ -15,6 +16,16 @@ with abrir() as g:
         for (const bruta of t.aulas) {
           const a = { testes: [], ...bruta };
           const diz = (o, r) => ruins.push(`${a.id} ${o}: ${JSON.stringify({ e: r.erro, t: r.testes, s: (r.saida || []).slice(0, 8) })}`);
+          const modelo = linhasDoModelo(a), pede = modelo.filter(l => l.texto && !SO_FECHA.test(l.texto)), comuns = pede.filter(l => COMUNS[a.lang]?.[l.texto.trim()]).length;
+          if (PASSOS[a.id].length !== pede.length - comuns || pede.some(l => !l.diz)) ruins.push(`${a.id}: ${pede.length - comuns} linhas e ${PASSOS[a.id].length} explicações`);
+          if (a.tipo !== 'adivinhar') {
+            const codigo = MODELOS[a.id], igual = semComentarios(a.resposta, t.lang).split('\\n').filter(l => l.trim()).length === codigo.split('\\n').filter(l => l.trim()).length;
+            if (!igual) ruins.push(a.id + ': o modelo não tem as mesmas linhas da resposta');
+            const copia = await corrigir(a, codigo); if (!copia.erro && copia.testes.every(Boolean)) ruins.push(a.id + ': copiar o modelo passa');
+            if (!a.html) { const m = await rodarAula({ ...a, testes: [], banco: a.banco && a.banco + BIBLIOTECA }, codigo); if (m.erro) diz('modelo', m); }
+            const sai = a.espera ?? RESULTADOS[a.id];
+            if (t.lang !== 'html' && t.lang !== 'css' && !a.html) { const r = await rodarAula({ ...a, testes: [] }, a.resposta); if (norma(r.saida.join('\\n')) !== norma(sai)) diz('resultado mostrado', r); }
+          }
           if (!a.dicas?.length || !a.porque?.length) ruins.push(a.id + ' sem ajuda');
           if (a.tipo !== 'adivinhar') {
             const r = await corrigir(a, a.resposta); if (r.erro || !r.testes.every(Boolean)) diz('resposta', r);
@@ -34,5 +45,6 @@ with abrir() as g:
       return ruins;
     }''', langs)
     print(' '.join(langs) or 'todas', 'OK' if not ruins else '\n'.join(ruins))
+    g.erros = [e for e in g.erros if 'praia.jpg' not in e]  # a imagem do modelo de html-3 não existe de propósito
     if g.erros: print('erros na tela:', g.erros[:5])
     sys.exit(bool(ruins or g.erros))

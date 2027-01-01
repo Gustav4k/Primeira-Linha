@@ -2,7 +2,7 @@
 const PADRAO = {
   tema: 'cartaz', destaque: '#ffc21a', titulo: 'dela', leitura: 'atkinson', codigo: 'jetbrains', letra: 16, zoom: 100, cantos: 'suave',
   movimento: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'leve' : 'tudo', ritmo: 1, fundo: 'codigo', confete: true, faisca: true, passagem: 'cursor', volume: 35,
-  recuo: 0, fechar: true, legendas: true, velocidade: 1, abrir: 'inicio', autoProcurar: true,
+  recuo: 0, fechar: true, modelo: true, legendas: true, velocidade: 1, abrir: 'inicio', autoProcurar: true,
 };
 const CHAVE_AJUSTES = 'primeira-linha-ajustes';
 let ajustes = { ...PADRAO };

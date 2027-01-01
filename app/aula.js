@@ -4,6 +4,7 @@ function telaAula(aula) {
   const visual = lang === 'html' || lang === 'css' || !!aula.html, adivinhar = aula.tipo === 'adivinhar';
   const proxima = trilha.aulas[aula.numero], anterior = trilha.aulas[aula.numero - 2];
   const exemploVisual = visual && !aula.exemplo.sai;
+  const modelo = linhasDoModelo(aula);
   document.title = `${aula.titulo} · ${trilha.nome}`;
 
   app.innerHTML = `
@@ -24,12 +25,18 @@ function telaAula(aula) {
           <p class="rotulo" data-entra>${visual ? 'Aparece assim:' : 'Aparece na tela:'}</p>
           ${exemploVisual ? '<iframe class="quadro" id="quadro-exemplo" data-entra sandbox="allow-scripts" title="Resultado do exemplo"></iframe>' : `<pre class="tela" tabindex="0" data-entra>${escapar(aula.exemplo.sai)}</pre>`}
           <div data-entra>${palavras(aula.exemplo.codigo, lang)}</div>
+          <section class="linhas do-modelo" aria-labelledby="linha-por-linha" data-entra>
+            <h2 id="linha-por-linha">${adivinhar ? 'O código da pergunta, linha por linha' : 'O código parecido, linha por linha'}</h2>
+            <ol>${modelo.map((l, i) => l.diz ? `<li data-linha="${i}"${l.nova ? ' class="nova"' : ''}><span class="n" aria-hidden="true">${i + 1}</span><div><code>${colorir(l.texto.trim(), lang)}</code><p>${texto(l.diz)}</p></div></li>` : '').join('')}</ol>
+            ${modelo.some(l => l.texto.trim() === '}') ? '<p class="nota">As linhas que só têm <code>}</code> fecham o que foi aberto com <code>{</code>. Cada uma que abre precisa da sua que fecha.</p>' : ''}
+          </section>
         </article>
         <section class="pratica" aria-labelledby="sua-vez">
           <h2 id="sua-vez" data-entra>${TIPOS[aula.tipo]}</h2>
           <p class="tarefa" data-entra>${texto(aula.tarefa)}</p>
           ${aula.html && !adivinhar ? `<details class="html-da-aula" data-entra><summary>Ver o HTML desta página</summary>${bloco(aula.html, 'html')}</details>` : ''}
           ${aula.banco ? '<div id="banco" data-entra></div>' : ''}
+          ${adivinhar ? '' : moldeModelo(aula, modelo, visual)}
           <div data-entra>${adivinhar ? moldePalpite(aula) : `${moldeEditor(ficha(aula.id).codigo ?? aula.inicio, 'Seu código em ' + trilha.nome)}
             <div class="acoes"><button type="button" class="botao" id="rodar">Rodar e conferir</button><button type="button" class="discreto" id="recomecar">Recomeçar</button></div>${ATALHOS}`}</div>
           <div id="veredito" role="status"></div>
@@ -59,7 +66,8 @@ function telaAula(aula) {
   const veredito = el('veredito'), saida = el('saida');
   let viva = true, tentou = false, desligarQuadro = () => {}, pararEscrita = () => {};
   const desligarExemplo = exemploVisual ? mostrarPagina(el('quadro-exemplo'), { lang, html: aula.exemplo.html || aula.html || '', css: aula.css }, aula.exemplo.codigo) : () => {};
-  largarTela = () => { viva = false; desligarQuadro(); desligarExemplo(); pararEscrita(); };
+  const desligarAlvo = visual && !adivinhar ? mostrarPagina(el('quadro-alvo'), { ...aula, html: aula.html || '' }, aula.resposta) : () => {};
+  largarTela = () => { viva = false; desligarQuadro(); desligarExemplo(); desligarAlvo(); pararEscrita(); };
   const atualizarOnda = () => { app.querySelector('.faixa .onda').innerHTML = onda(trilha, aula.id); };
   const dizer = (classe, html) => { veredito.className = ''; void veredito.offsetWidth; veredito.className = classe; veredito.innerHTML = html; veredito.scrollIntoView({ block: 'nearest', behavior: comMovimento() ? 'smooth' : 'auto' }); };
 
@@ -68,6 +76,21 @@ function telaAula(aula) {
     pararEscrita();
     alvoExemplo.parentElement.style.minHeight = alvoExemplo.parentElement.offsetHeight + 'px';
     pararEscrita = digitar(alvoExemplo, codigoExemplo, c => colorir(c, lang));
+  });
+
+  // Esconder o quadro vale para todas as aulas, para quem quiser tentar sem ajuda.
+  const raiz = app.querySelector('.aula'), chaveModelo = el('modelo-chave'), mostrarModelo = () => {
+    if (!chaveModelo) return;
+    raiz.classList.toggle('sem-modelo', !ajustes.modelo);
+    chaveModelo.setAttribute('aria-expanded', String(ajustes.modelo));
+    chaveModelo.textContent = ajustes.modelo ? 'Esconder' : 'Mostrar';
+  };
+  mostrarModelo();
+  chaveModelo?.addEventListener('click', () => { mudarAjuste('modelo', !ajustes.modelo); mostrarModelo(); });
+  // Passar o mouse em uma linha acende a mesma linha do outro lado.
+  raiz.addEventListener('pointerover', e => {
+    const n = e.target.closest?.('[data-linha]')?.dataset.linha;
+    raiz.querySelectorAll('[data-linha]').forEach(l => l.classList.toggle('acesa', l.dataset.linha === n));
   });
 
   if (aula.banco) {
@@ -158,8 +181,8 @@ function telaAula(aula) {
     });
     el('recomecar').addEventListener('click', async () => {
       const f = ficha(aula.id);
-      if (await perguntar(`<h2>Recomeçar esta aula?</h2><p>O que você escreveu aqui vai ser apagado.${f.vi ? ' A marca "vi a resposta" também sai, para você tentar de novo.' : ''}</p>`, [['sim', 'Recomeçar'], ['', 'Voltar']]) !== 'sim') return;
-      gravar(aula.id, { codigo: undefined, vi: undefined, passou: undefined });
+      if (await perguntar(`<h2>Recomeçar esta aula?</h2><p>O que você escreveu aqui vai ser apagado.${f.vi || f.sozinho ? ' A aula também volta a ficar por fazer.' : ''}</p>`, [['sim', 'Recomeçar'], ['', 'Voltar']]) !== 'sim') return;
+      gravar(aula.id, { codigo: undefined, vi: undefined, passou: undefined, sozinho: undefined });
       rota();
     });
     el('explicar').addEventListener('click', () => {
@@ -210,6 +233,21 @@ function telaAula(aula) {
     el('tentar').addEventListener('click', () => { verResposta.click(); app.querySelector('#codigo, #palpite input').focus(); });
     caixaR.querySelector('h3').focus();
   });
+}
+
+// Mostra aonde chegar sem entregar a resposta: o resultado na tela e um código de mesmo formato sobre outro assunto.
+function moldeModelo(aula, modelo, visual) {
+  const marcadas = modelo.some(l => l.nova), todas = marcadas && modelo.every(l => l.nova || !l.texto), sai = aula.espera ?? RESULTADOS[aula.id];
+  return `<section class="modelo" aria-labelledby="modelo-nome" data-entra>
+    <header><h3 id="modelo-nome">Onde você precisa chegar</h3><button type="button" class="discreto" id="modelo-chave" aria-controls="modelo-codigo"></button></header>
+    <div class="do-modelo" id="modelo-codigo">
+      <p class="rotulo">${LIVRES.includes(aula.id) ? 'O resultado, por exemplo:' : 'O resultado do seu código:'}</p>
+      ${visual ? '<iframe class="quadro" id="quadro-alvo" sandbox="allow-scripts" title="Resultado esperado"></iframe>' : `<pre class="tela" tabindex="0">${escapar(sai)}</pre>`}
+      <p class="rotulo">Um código parecido com o que você vai ${aula.tipo === 'consertar' ? 'deixar pronto' : 'escrever'}:</p>
+      <p>Ele faz outra coisa, com outros nomes e valores. Use o formato e troque pelo que a tarefa pede.${marcadas && !todas ? ' As linhas com a marca <i class="marca-nova" aria-hidden="true"></i> mostram o tipo de linha que falta no seu.' : ''}</p>
+      <pre class="codigo" tabindex="0"><code>${modelo.map((l, i) => `<span class="linha${l.nova ? ' nova' : ''}" data-linha="${i}">${l.nova && !todas ? '<span class="so-leitor">Falta uma assim: </span>' : ''}${colorir(l.texto, aula.lang) || ' '}</span>`).join('')}</code></pre>
+    </div>
+  </section>`;
 }
 
 function moldePalpite(aula) {
